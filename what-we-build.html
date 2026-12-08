@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What We Build | Services & Tech Stack | PavitraTech</title>
+  <meta name="description" content="PavitraTech — Bold Tech for Brave Brands. Websites, AI Automation, Cybersecurity, and Digital Ecosystems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Share+Tech+Mono&display=swap" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+
+
+
+
+
+  .services-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 20px;
+    background: #010101;
+    color: #f9f9f9;
+    font-family: 'Exo 2', sans-serif;
+    flex-wrap: wrap;
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  .services-text {
+    flex: 1;
+    min-width: 20px;
+    max-width: 650px;
+  }
+
+  .services-text h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    color: #00ffff;
+    text-shadow: 0 0 15px #00ffff;
+    margin-bottom: 25x;
+  }
+
+  .services-text h1 .glitch {
+    position: relative;
+    color: #f9f9f9;
+    animation: glitch-anim 2s infinite;
+  }
+
+  @keyframes glitch-anim {
+    0% {
+      text-shadow:
+        2px 0 #00ffff,
+        -2px 0 #ff00ff;
+    }
+    20% {
+      text-shadow:
+        -2px 0 #00ffff,
+        2px 0 #ff00ff;
+    }
+    40% {
+      text-shadow:
+        2px 2px #00ffff,
+        -2px -2px #ff00ff;
+    }
+    60% {
+      text-shadow:
+        -2px 2px #00ffff,
+        2px -2px #ff00ff;
+    }
+    80% {
+      text-shadow:
+        2px 0 #00ffff,
+        -2px 0 #ff00ff;
+    }
+    100% {
+      text-shadow:
+        -2px 0 #00ffff,
+        2px 0 #ff00ff;
+    }
+  }
+
+  .services-text p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #a0f0f0;
+    margin-bottom: 35px;
+    letter-spacing: 0.7px;
+  }
+
+  .services-cta {
+    display: flex;
+    align-items: center;
+  }
+
+  .services-cta button {
+  padding: 20px 22px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-left: 40px;
+  background: linear-gradient(135deg, #00ffe0, #00b8ff);
+  color: #000;
+  border: none;
+  border-radius: 25px;
+  text-decoration: none;
+  box-shadow: 0 0 15px rgba(0, 255, 200, 0.4);
+  transition: all 0.3s ease;
+  cursor: pointer;}
+
+  .services-cta button:hover {
+    background: #00b8ff;
+    box-shadow: 0 0 30px #00ffe0;
+  }
+
+  #services-lottie {
+    flex: 1;
+    min-width: 320px;
+    max-width: 400px;
+    height: 400px;
+    filter: drop-shadow(0 0 15px #00ffff);
+  }
+
+  @media (max-width: 768px) {
+    .services-hero {
+      flex-direction: column-reverse;
+      text-align: center;
+      padding: 60px 15px;
+      gap: 30px;
+    }
+
+    #services-lottie {
+      height: 280px;
+      max-width: 100%;
+      margin-bottom: 25px;
+    }
+  }
+
+
+
+    
+
+    .pt-block-7 {
+      margin: 0;
+      padding: 0;
+      font-family: 'Exo 2', sans-serif;
+      background-color: #010101;
+      color: #f9f9f9;
+      line-height: 2;
+    }
+
+    .roadmap-container {
+      width: 100%;
+      padding: 50px 20px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 0;
+    }
+
+    .timeline::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      height: 100%;
+      width: 2px;
+      background-color: rgba(0, 255, 255, 0.2);
+      transform: translateX(-50%);
+      box-shadow: 0 0 10px #f9f9f9;
+    }
+
+    .phase {
+      display: flex;
+      margin-bottom: 100px;
+      position: relative;
+      opacity: 0;
+      transition: opacity 1s, transform 1s ease-out;
+      width: 100%;
+      cursor: default;
+    }
+
+    .phase:nth-child(odd) {
+      justify-content: flex-start;
+      transform: translateX(-100px);
+    }
+
+    .phase:nth-child(even) {
+      justify-content: flex-end;
+      transform: translateX(100px);
+    }
+
+    .phase.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .phase-icon {
+       width: 50px;
+      height: 50px;
+      background-color: rgba(255, 255, 255, 0.3);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      z-index: 1;
+      transition: all 0.3s ease;
+    }
+
+    .phase:hover .phase-icon {
+      box-shadow: 0 0 20px #f9f9f9;
+    }
+
+    .phase-content {
+      width: 320px;
+      background: rgba(0, 255, 255, 0.1);
+      backdrop-filter: blur(15px);
+      padding: 20px;
+      border-radius: 12px;
+      color: #f9f9f9;
+      box-shadow: 0 0 0px #f9f9f9;
+      position: relative;
+      transition: box-shadow 0.3s ease, transform 0.3s ease;
+    }
+
+    .phase:hover .phase-content {
+      box-shadow: 0 0 0px #f9f9f9, 0 10px 20px rgba(0, 255, 255, 0.4);
+      transform: translateY(-8px);
+    }
+
+    .phase:nth-child(odd) .phase-content {
+      margin-left: 80px;
+      text-align: left;
+    }
+
+    .phase:nth-child(even) .phase-content {
+      margin-right: 80px;
+      text-align: right;
+    }
+
+    .phase-title {
+      font-size: 24px;
+      font-weight: bold;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      color: #00fff7;
+      text-shadow: 0 0 px #00fff7, 0 0 10px #00fff7;
+    }
+
+    .phase-description {
+      font-size: 16px;
+      color: #a0ffff;
+      margin-bottom: 15px;
+    }
+
+    button.learn-more {
+    background: linear-gradient(135deg, #00ffe0, #00b8ff);
+  color: #000;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s ease;
+  display: inline-block;
+}
+.partner-cta:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #00b8ff, #00ffe0);
+    }
+  
+
+
+    
+
+    .pt-block-11 {
+      margin: 0;
+      padding: 0;
+      background: #000;
+      font-family: 'Exo 2', sans-serif;
+      color: #fff;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .tech-section {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.07);
+      border-radius: 20px;
+      padding: 35px 20px;
+      backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(0, 255, 255, 0.2);
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+    }
+
+    .section-title {
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #00fff7;
+      margin-bottom: 30px;
+      text-align: center;
+      user-select: none;
+      text-shadow: 0 0 5px #00fff7aa;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: 30px;
+      position: relative;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: none;
+      padding: 10px 20px;
+      font-weight: 600;
+      font-size: 16px;
+      color: #00fff7cc;
+      cursor: pointer;
+      position: relative;
+      border-radius: 8px;
+      transition: color 0.3s ease;
+      font-family: 'Exo 2', sans-serif;
+    }
+
+    .tab-btn:hover:not(.active) {
+      color: #00fff7ee;
+    }
+
+    .tab-btn.active {
+      color: #00fff7;
+      font-weight: 700;
+    }
+
+    .underline {
+      position: absolute;
+      bottom: px;
+      height: px;
+      background: #00fff7;
+      border-radius: px;
+      transition: left 0.35s ease, width 0.35s ease;
+      box-shadow: 0 0 12px #00fff7bb;
+    }
+
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.4s ease forwards;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .tab-content.active {
+      display: grid;
+    }
+
+    .logo-container {
+      width: 100px;
+      height: 70px;
+      background: transparent;
+      border-radius: 14px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: default;
+      border: 2.5px solid transparent;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .logo-container:hover {
+      transform: scale(1.1);
+      border-color: #00fff7aa;
+      box-shadow: 0 0 12px #00fff7bb;
+    }
+
+    .logo-container img {
+      max-height: 50px;
+      max-width: 100%;
+      object-fit: contain;
+      user-select: none;
+      pointer-events: none;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media screen and (max-width: 768px) {
+      .section-title {
+        font-size: 2rem;
+      }
+      .tab-btn {
+        font-size: 14px;
+        padding: 8px 16px;
+      }
+      .logo-container {
+        width: 80px;
+        height: 60px;
+      }
+    }
+
+    @media screen and (max-width: 480px) {
+      .tabs {
+        gap: 10px;
+      }
+      .tab-btn {
+        font-size: 13px;
+        padding: 6px 12px;
+      }
+    }
+  
+
+
+    .pt-block-15 {
+      margin: 0;
+      padding: 0;
+      background: #0f0f0f;
+      color: white;
+      font-family: 'Exo 2', sans-serif;
+    }
+
+    .core-values-section {
+      padding: 120px 50px;
+      text-align: center;
+    }
+
+    @keyframes pulseText {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 80px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .value-card {
+      backdrop-filter: blur(16px);
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 30px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 0 20px rgba(0, 255, 370, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      transform-style: preserve-3d;
+      perspective: 1000px;
+    }
+
+    .value-card:hover {
+      transform: translateY(-10px) rotateX(5deg) rotateY(2deg);
+      box-shadow: 0 0 25px rgba(0, 255, 204, 0.7), 0 0 50px rgba(0, 255, 204, 0.3);
+    }
+
+    .value-card .icon {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .value-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: #00ffe0;
+    }
+
+    .value-card p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #ccc;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    @media (max-width: 600px) {
+      .section-title {
+        font-size: 2.2rem;
+      }
+      .value-card h3 {
+        font-size: 1.3rem;
+      }
+      .value-card p {
+        font-size: 0.9rem;
+      }
+    }
+  
+
+
+  .slider-wrapper {
+    overflow: hidden;
+    width: 100%;
+    background: #010101;
+    padding: 40px 0;
+    height: 250px; /* slightly increased for spacing */
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px; /* adds vertical space between rows */
+  }
+
+  .slider-row {
+    display: flex;
+    
+    justify-content: space-around;
+    align-items: center; /* Vertically center images */
+    width: 250%; /* Because of duplicate images */
+    animation: scroll 20s linear infinite;
+    line-height: 2; /* Remove extra vertical spacing */
+  }
+
+  .slider-row.reverse {
+    animation-direction: reverse;
+  }
+
+  /* Increased horizontal space between images only in second row */
+  .slider-row.reverse img {
+    margin: 0 50px; /* Adjust spacing here */
+  }
+
+  .slider-row img {
+    height: 80px;
+    filter: grayscale(100%) brightness(1.);
+    transition: transform 0.3s, filter 0.3s;
+    vertical-align: middle;
+  }
+
+  .slider-row img:hover {
+    transform: scale(1.3);
+    filter: grayscale(0%) brightness(1.);
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+
+
+
+
+.mini-services-section {
+  background: #010101;
+  padding: 100px 30px 80px;
+  text-align: center;
+  font-family: 'Exo 2', sans-serif;
+  color: #fff;
+}
+
+.services-title {
+  font-size: 38px;
+  color: #00ffe0;
+  text-shadow: 0 0 10px rgba(0, 255, 200, 0.3);
+  margin-bottom: 60px;
+}
+
+.services-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  justify-content: center;
+}
+
+.service-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(0, 255, 200, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 24px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 0 25px rgba(0, 255, 200, 0.05);
+}
+
+.service-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 0 30px rgba(0, 255, 200, 0.25);
+  border-color: rgba(0, 255, 200, 0.3);
+}
+
+.service-card h3 {
+  color: #00ffe0;
+  margin-top: 16px;
+  font-size: 20px;
+}
+
+.service-card p {
+  color: #e0e0e0;
+  font-size: 15px;
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.service-lottie {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+}
+
+
+
+  
+
+  .cta-button-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 0;
+    text-align: center;
+  }
+
+  .cta-button {
+    padding: 20px 22px;
+    font-size: 16px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #00ffe0, #00b8ff);
+    color: #000;
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 0 15px rgba(0, 255, 200, 0.4);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Exo 2', sans-serif;
+  }
+
+  .cta-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(0, 255, 200, 0.7);
+  }
+
+  /* Popup styles */
+  .form-popup {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .form-popup-content {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    padding: 40px;
+    max-width: 600px;
+    width: 90%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    position: relative;
+  }
+
+  .close-btn {
+    position: absolute;
+    top: 20px; right: 20px;
+    background: transparent;
+    border: none;
+    font-size: 3em;
+    color: #fff;
+    cursor: pointer;
+  }
+
+  .close-btn:hover {
+    color: #f44336;
+  }
+
+
+
+.faq-section {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(0,255,190,0.3);
+  box-shadow: 0 0 15px rgba(0,255,170,0.3);
+  color: #f9f9f9;
+  font-family: 'Exo 2', sans-serif;
+}
+
+.faq-section h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #00ffcc;
+  border-bottom: 1px solid rgba(0,255,170,0.2);
+  padding-bottom: 10px;
+}
+
+.faq-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 15px 0;
+}
+
+.faq-question {
+  cursor: pointer;
+  font-weight: 600;
+  position: relative;
+  padding-right: 30px;
+}
+
+.faq-question::after {
+  content: '+';
+  position: absolute;
+  right: 0;
+  top: 0;
+  font-size: 20px;
+  color: #f9f9f9;
+  transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-question::after {
+  content: '-';
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  display: none;
+  margin-top: 10px;
+  color: #f9f9f9;
+  font-weight: 300;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+  </style>
+</head>
+<body class="pt-body">
+  <header class="pt-navbar">
+  <div class="pt-nav-inner">
+    <a href="index.html" class="pt-brand">
+      <span class="pt-brand-dot"></span>
+      <span>PAVITRATECH</span>
+    </a>
+    <button class="pt-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="pt-nav-links" aria-label="Main navigation">
+      <a href="index.html" class="">Home</a><a href="inside-pavitratech.html" class="">Inside PavitraTech</a><a href="what-we-build.html" class="active ">What We Build</a><a href="solutions.html" class="">Solutions</a><a href="development.html" class="">Development</a><a href="case-study.html" class="">Case Study</a><a href="join-pavitratech.html" class="">Join Us</a><a href="connect-with-us.html" class="pt-nav-cta">Connect</a>
+    </nav>
+  </div>
+</header>
+  <main class="pt-main">
+    <div class="pt-section-wrap pt-block-1"><div style="position: relative; background-color: transparent; padding: 40px 20px; margin: 0 auto; overflow: hidden;">
+
+  <!-- Static, Visible Heading -->
+  <h1 style="
+    position: absolute;
+    top: 5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 25px;
+    font-family: 'Orbitron', sans-serif;
+    color: #f9f9f9;
+    z-index: 0;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0.8;
+    letter-spacing: 3px;
+  ">
+  What we build
+  </h1>
+
+  <!-- Spline Embed -->
+  <iframe 
+    src="https://my.spline.design/nexbotrobotcharacterconcept-m8USJprHNXCjJzPMZVEpRDEQ/" 
+    frameborder="0" 
+    width="90%" 
+    height="550px" 
+    style="display: block; border: none; background: transparent; margin: auto; position: relative; z-index: 1;">
+  </iframe>
+</div>
+
+<!-- Import Orbitron Font --></div>
+
+    <div class="pt-section-wrap pt-block-3"><!-- Include Lottie Script -->
+
+
+<!-- Google Font -->
+
+
+
+
+<section class="services-hero">
+  <div class="services-text">
+    <h1>
+      Crafting <span class="glitch">Tomorrow’s Tech</span>, Today.
+    </h1>
+    <p>
+      Explore our cutting-edge services powered by AI, cybersecurity, and visionary development. Let’s build innovative solutions that make an impact — together.
+    </p>
+    <div class="services-cta">
+     <button onclick="window.location.href='what-we-build.html';">
+  Explore Our Services
+</button>
+
+    </div>
+  </div>
+
+  <div id="services-lottie"></div>
+</section></div>
+
+    <div class="pt-section-heading" data-aos="fade-up">
+    <h2>What we provide</h2>
+  </div>
+
+    <div class="pt-section-wrap pt-block-7"><section class="roadmap-container">
+  <div class="timeline">
+
+    <!-- Phase 1 -->
+    <div class="phase">
+      <div class="phase-icon">
+        <lottie-player src="https://assets5.lottiefiles.com/packages/lf20_qp1q7mct.json" background="transparent" speed="1" style="width: 50px; height: 50px;" loop autoplay></lottie-player>
+      </div>
+      <div class="phase-content">
+        <div class="phase-title">Development</div>
+        <p class="phase-description">Custom websites, apps, ERP, and tailored digital solutions to match your business goals.</p>
+       <button class="learn-more" onclick="window.location.href='development.html'">Learn More</button>
+      </div>
+    </div>
+
+    <!-- Phase 2 -->
+    <div class="phase">
+      <div class="phase-icon">
+        <lottie-player src="https://assets2.lottiefiles.com/packages/lf20_kdx6cani.json" background="transparent" speed="1" style="width: 50px; height: 50px;" loop autoplay></lottie-player>
+      </div>
+      <div class="phase-content">
+        <div class="phase-title">Solutions</div>
+        <p class="phase-description">AI-powered automation and smart integrations to skyrocket efficiency.</p>
+       <button class="learn-more" onclick="window.location.href='solutions.html'">Learn More</button>
+
+      </div>
+    </div>
+
+    <!-- Phase 3 -->
+    <div class="phase">
+      <div class="phase-icon">
+        <lottie-player src="https://assets1.lottiefiles.com/packages/lf20_M9p23l.json" background="transparent" speed="1" style="width: 50px; height: 50px;" loop autoplay></lottie-player>
+      </div>
+      <div class="phase-content">
+        <div class="phase-title">Cybersecurity</div>
+        <p class="phase-description">Guarding your digital presence with advanced security protocols.</p>
+        <button class="learn-more" onclick="window.location.href='connect-with-us.html?topic=cybersecurity'">Learn More</button>
+
+      </div>
+    </div>
+
+    <!-- Phase 4 -->
+    <div class="phase">
+      <div class="phase-icon">
+        <lottie-player src="https://assets9.lottiefiles.com/packages/lf20_3vbOcw.json" background="transparent" speed="1" style="width: 50px; height: 50px;" loop autoplay></lottie-player>
+      </div>
+      <div class="phase-content">
+        <div class="phase-title">Consultation</div>
+        <p class="phase-description">Strategic IT consulting to guide your digital transformation.</p>
+       <button class="learn-more" onclick="window.location.href='connect-with-us.html?topic=consultation'">Learn More</button>
+
+      </div>
+    </div>
+
+    <!-- Phase 5 -->
+    <div class="phase">
+      <div class="phase-icon">
+        <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_9cyyl8i4.json" background="transparent" speed="1" style="width: 50px; height: 50px;" loop autoplay></lottie-player>
+      </div>
+      <div class="phase-content">
+        <div class="phase-title">Legal</div>
+        <p class="phase-description">Legal & compliance support for tech firms and startups worldwide.</p>
+        <button class="learn-more" onclick="window.location.href='terms.html'">Learn More</button>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Lottie Player CDN -->
+
+
+<!-- Scroll Animation Script --></div>
+
+    <div class="pt-section-heading" data-aos="fade-up">
+    <h2>Our Tech Stack / Tools We Use</h2>
+  </div>
+
+    <div class="pt-section-wrap pt-block-11"><section class="tech-section" aria-label="Technology Stack and Tools">
+
+  <div class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="web">Web</button>
+    <button class="tab-btn" data-tab="app">App</button>
+    <button class="tab-btn" data-tab="ai">AI/ML</button>
+    <button class="tab-btn" data-tab="cyber">Cybersecurity</button>
+    <div class="underline"></div>
+  </div>
+
+  <div id="web" class="tab-content active">
+    <div class="logo-container" title="HTML5">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" />
+    </div>
+    <div class="logo-container" title="CSS3">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" />
+    </div>
+    <div class="logo-container" title="JavaScript">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+    </div>
+    <div class="logo-container" title="React">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+    </div>
+    <div class="logo-container" title="Next.js">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" />
+    </div>
+    <div class="logo-container" title="Node.js">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+    </div>
+  </div>
+
+  <div id="app" class="tab-content">
+    <div class="logo-container" title="Flutter">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" />
+    </div>
+    <div class="logo-container" title="Kotlin">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin" />
+    </div>
+    <div class="logo-container" title="Swift">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" alt="Swift" />
+    </div>
+    <div class="logo-container" title="Figma">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" alt="Figma" />
+    </div>
+    <div class="logo-container" title="React Native">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React Native" />
+    </div>
+  </div>
+
+  <div id="ai" class="tab-content">
+    <div class="logo-container" title="Python">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />
+    </div>
+    <div class="logo-container" title="TensorFlow">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" />
+    </div>
+    <div class="logo-container" title="PyTorch">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" />
+    </div>
+    <div class="logo-container" title="OpenAI">
+      <img src="assets/openai.svg" alt="OpenAI" />
+    </div>
+  </div>
+
+  <div id="cyber" class="tab-content">
+    <div class="logo-container" title="Kali Linux">
+      <img src="assets/kali.svg" alt="Kali Linux" />
+    </div>
+    <div class="logo-container" title="Wireshark">
+      <img src="assets/wireshark.svg" alt="Wireshark" />
+    </div>
+    <div class="logo-container" title="Metasploit">
+      <img src="assets/metasploit.svg" alt="Metasploit" />
+    </div>
+  </div>
+</section></div>
+
+    <div class="pt-section-heading" data-aos="fade-up">
+    <h2>Why join Pavitratech ?</h2>
+  </div>
+
+    <div class="pt-section-wrap pt-block-15"><section class="core-values-section">
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="icon">🔒</div>
+        <h3>Integrity & Security</h3>
+        <p>We operate with unshakable honesty and engineer bulletproof digital fortresses.</p>
+      </div>
+      <div class="value-card">
+        <div class="icon">🧠</div>
+        <h3>Innovation by Design</h3>
+        <p>We don't follow trends—we create them with intentional, intelligent design.</p>
+      </div>
+      <div class="value-card">
+        <div class="icon">🤝</div>
+        <h3>Client-First Culture</h3>
+        <p>Every feature, every pixel, every line of code—crafted for client impact.</p>
+      </div>
+      <div class="value-card">
+        <div class="icon">⚡</div>
+        <h3>Speed & Scalability</h3>
+        <p>From MVPs to enterprise-grade giants—fast, flexible, future-ready.</p>
+      </div>
+      <div class="value-card">
+        <div class="icon">🌍</div>
+        <h3>Global Thinking</h3>
+        <p>We code local but think planetary—solutions with worldwide reach.</p>
+      </div>
+      <div class="value-card">
+        <div class="icon">📈</div>
+        <h3>Result-Driven Execution</h3>
+        <p>Ideas are cool. Outcomes are cooler. We build to deliver results.</p>
+      </div>
+    </div>
+  </section></div>
+
+    <div class="pt-section-wrap pt-block-17"><div class="slider-wrapper">
+  <!-- Row 1 (Left to Right) -->
+  <div class="slider-row">
+    <img src="assets/partner-pavitratech.svg" alt="">
+    <img src="assets/partner-google-news.svg" alt="">
+    <img src="assets/partner-ani.svg" alt="">
+    <img src="assets/partner-google-seo.svg" alt="">
+    <img src="assets/partner-google-partner.svg" alt="">
+
+    <!-- Duplicate logos for seamless scroll -->
+    <img src="assets/partner-pavitratech.svg" alt="">
+    <img src="assets/partner-google-news.svg" alt="">
+    <img src="assets/partner-ani.svg" alt="">
+    <img src="assets/partner-google-seo.svg" alt="">
+    <img src="assets/partner-google-partner.svg" alt="">
+  </div></div>
+
+    <div class="pt-section-heading" data-aos="fade-up">
+    <h2>Explore our experties</h2>
+  </div>
+
+    <div class="pt-section-wrap pt-block-20"><!-- LottiePlayer CDN -->
+
+
+<!-- What We Do Best Section -->
+<section class="mini-services-section">
+  
+  <div class="services-wrapper">
+    
+    <!-- Card 1: Development -->
+    <div class="service-card">
+      <lottie-player src="https://assets5.lottiefiles.com/packages/lf20_qp1q7mct.json" background="transparent" speed="1" loop autoplay class="service-lottie"></lottie-player>
+      <h3>Development</h3>
+      <p>Modern websites & apps built with React, Flutter, Next.js, and clean UI/UX.</p>
+    </div>
+
+    <!-- Card 2: AI & Automation -->
+    <div class="service-card">
+      <lottie-player src="https://assets2.lottiefiles.com/packages/lf20_kdx6cani.json
+
+" background="transparent" speed="1" loop autoplay class="service-lottie"></lottie-player>
+      <h3>AI & Automation</h3>
+      <p>Smart AI agents, RPA bots, and automation solutions using AI & low-code tools.</p>
+    </div>
+
+    <!-- Card 3: Cybersecurity -->
+    <div class="service-card">
+      <lottie-player src="https://assets1.lottiefiles.com/packages/lf20_M9p23l.json" background="transparent" speed="1" loop autoplay class="service-lottie"></lottie-player>
+      <h3>Cybersecurity</h3>
+      <p>Penetration testing, ethical hacking, SOC setups, and ISO-compliant solutions.</p>
+    </div>
+
+    <!-- Card 4: Legal -->
+    <div class="service-card">
+      <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_9cyyl8i4.json" background="transparent" speed="1" loop autoplay class="service-lottie"></lottie-player>
+      <h3>Legal</h3>
+      <p>IT policies, data protection, cyber law advisory, contracts, and compliance consulting.</p>
+    </div>
+    
+  </div>
+</section>
+
+<!-- Styling -->
+
+
+<!-- CTA Button Wrapper -->
+<div class="cta-button-wrapper">
+  <button id="openFormBtn" class="cta-button">Book a consultation call</button>
+</div>
+
+<!-- Popup Form (hidden by default) -->
+<div id="contactFormPopup" class="form-popup" style="display:none;">
+  <div class="form-popup-content">
+    <button class="close-btn" id="closeFormBtn">&times;</button>
+    <div id="fluentFormContainer">
+      <form class="pt-form pt-popup-form" data-form-name="Quick Project Inquiry">
+      <h3 class="pt-form-title">Let's Build Something Wild!</h3>
+      <p class="pt-form-sub">Tell us what you want to build and we'll get right back to you.</p>
+      <div class="pt-field"><label>Your Name</label><input type="text" name="name" required placeholder="Alex Rivera"></div>
+      <div class="pt-field"><label>Email Address</label><input type="email" name="email" required placeholder="you@company.com"></div>
+      <div class="pt-field"><label>What are we building?</label><input type="text" name="project" required placeholder="AI Chatbot, Website, SaaS, Automation..."></div>
+      <div class="pt-field"><label>Details</label><textarea name="message" rows="3" placeholder="Timeline, goals, or any cool ideas..."></textarea></div>
+      <button type="submit" class="pt-submit-btn">Send Inquiry →</button>
+      <div class="pt-form-status" aria-live="polite"></div>
+    </form>
+    </div>
+  </div>
+</div>
+
+<!-- Button & Popup Styling -->
+
+
+<!-- Popup functionality --></div>
+
+    <div class="pt-section-heading" data-aos="fade-up">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+
+    <div class="pt-section-wrap pt-block-24"><div class="faq-section">
+
+  <div class="faq-item">
+    <div class="faq-question">How can AI help my business?</div>
+    <div class="faq-answer">AI automates tasks, boosts decisions, and personalizes experiences. We craft tailored AI to skyrocket your growth.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">How long does it take to build a website or app?</div>
+    <div class="faq-answer">Basic sites take 7–10 days. Custom apps range from 4–6 weeks, always pixel-perfect and fast.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Is cybersecurity necessary for small businesses?</div>
+    <div class="faq-answer">Yes — 43% of attacks target small businesses. We protect you with top-tier digital defenses.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Can you build a custom ERP for my needs?</div>
+    <div class="faq-answer">Absolutely. From HR to inventory, our ERP systems match your workflows perfectly.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Do I need tech knowledge to use your AI tools?</div>
+    <div class="faq-answer">Not at all. Our systems are user-friendly and plug-and-play. We handle the complex stuff.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">How is your pricing structured?</div>
+    <div class="faq-answer">Starter, Growth, and Custom plans — designed to fit your size and scale. No hidden costs.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Do you offer post-launch support?</div>
+    <div class="faq-answer">Yes. All projects come with maintenance, updates, and optional support packages.</div>
+  </div>
+</div></div>
+  </main>
+  <footer class="pt-footer">
+  <div class="pt-footer-grid">
+    <div class="pt-footer-col">
+      <div class="pt-brand pt-footer-brand"><span class="pt-brand-dot"></span><span>PAVITRATECH</span></div>
+      <p>Bold Tech for Brave Brands. Building next-gen websites, AI agents, cybersecurity, and scalable digital ecosystems.</p>
+    </div>
+    <div class="pt-footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="inside-pavitratech.html">Inside PavitraTech</a></li>
+        <li><a href="what-we-build.html">What We Build</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="development.html">Development</a></li>
+      </ul>
+    </div>
+    <div class="pt-footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="case-study.html">Case Studies</a></li>
+        <li><a href="join-pavitratech.html">Join PavitraTech</a></li>
+        <li><a href="connect-with-us.html">Connect With Us</a></li>
+        <li><a href="terms.html">Privacy Policy &amp; Terms</a></li>
+      </ul>
+    </div>
+    <div class="pt-footer-col">
+      <h4>Work Lounge</h4>
+      <p>C Block, Noida Sector 44,<br>Uttar Pradesh - 201301</p>
+      <p><a href="mailto:ceo@pavitratech.com">ceo@pavitratech.com</a><br><a href="mailto:grow@pavitratech.com">grow@pavitratech.com</a></p>
+      <p><a href="tel:+917667910342">+91 7667910342</a> • <a href="tel:+917091731922">+91 7091731922</a></p>
+    </div>
+  </div>
+  <div class="pt-footer-bottom">
+    <span>© 2026 PavitraTech. All rights reserved.</span>
+    <div class="pt-footer-socials">
+      <a href="https://in.linkedin.com/company/pavitra-tech" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://x.com/pavitra_tech" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.instagram.com/pavitratech/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+  </div>
+</footer>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.7.4/lottie.min.js"></script>
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <script src="https://cdn.botpress.cloud/webchat/v2.4/inject.js"></script>
+  <script src="scripts.js"></script>
+  <script>
+(function(){
+lottie.loadAnimation({
+    container: document.getElementById('services-lottie'),
+    renderer: 'svg',
+    loop: true,
+    autoplay: true,
+    path: 'https://assets3.lottiefiles.com/packages/lf20_jcikwtux.json'
+  });
+})();
+</script>
+  <script>
+(function(){
+const phases = document.querySelectorAll('.phase');
+
+  const revealOnScroll = () => {
+    phases.forEach(phase => {
+      const top = phase.getBoundingClientRect().top;
+      const trigger = window.innerHeight * 0.85;
+      if (top < trigger) {
+        phase.classList.add('show');
+      }
+    });
+  };
+
+  window.addEventListener('scroll', revealOnScroll);
+  window.addEventListener('load', revealOnScroll);
+})();
+</script>
+  <script>
+(function(){
+const tabs = document.querySelectorAll(".tab-btn");
+  const contents = document.querySelectorAll(".tab-content");
+  const underline = document.querySelector(".underline");
+
+  function updateUnderline(el) {
+    const { offsetLeft: left, offsetWidth: width } = el;
+    underline.style.left = left + "px";
+    underline.style.width = width + "px";
+  }
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      tabs.forEach((t) => t.classList.remove("active"));
+      contents.forEach((c) => c.classList.remove("active"));
+      tab.classList.add("active");
+      document.getElementById(tab.dataset.tab).classList.add("active");
+      updateUnderline(tab);
+    });
+  });
+
+  // Initialize on first load
+  window.addEventListener("load", () => {
+    const activeTab = document.querySelector(".tab-btn.active");
+    updateUnderline(activeTab);
+  });
+
+  window.addEventListener("resize", () => {
+    const activeTab = document.querySelector(".tab-btn.active");
+    updateUnderline(activeTab);
+  });
+})();
+</script>
+  <script>
+(function(){
+const openBtn = document.getElementById('openFormBtn');
+  const closeBtn = document.getElementById('closeFormBtn');
+  const popup = document.getElementById('contactFormPopup');
+
+  openBtn.addEventListener('click', () => {
+    popup.style.display = 'flex';
+  });
+
+  closeBtn.addEventListener('click', () => {
+    popup.style.display = 'none';
+  });
+})();
+</script>
+  <script>
+(function(){
+document.querySelectorAll('.faq-question').forEach(question => {
+    question.addEventListener('click', () => {
+      const item = question.parentElement;
+      item.classList.toggle('active');
+    });
+  });
+})();
+</script>
+  <script>
+(function(){
+window.botpress.init({
+    botId: "bc350ccc-acec-4296-85df-629c5c8b32af",
+    clientId: "d42f8264-f1ca-406d-b5b9-255f04535e23",
+    configuration: {
+      color: "#5eb1ef",
+      themeMode: "light",
+      radius: 1,
+      fontFamily: "inter",
+      enableReset: true
+    }
+  });
+})();
+</script>
+</body>
+</html>

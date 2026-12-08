@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solutions | AI-Powered Business Solutions | PavitraTech</title>
+  <meta name="description" content="PavitraTech — Bold Tech for Brave Brands. Websites, AI Automation, Cybersecurity, and Digital Ecosystems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Share+Tech+Mono&display=swap" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+
+
+
+
+
+  .services-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 20px;
+    background: #010101;
+    color: #f9f9f9;
+    font-family: 'Exo 2', sans-serif;
+    flex-wrap: wrap;
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  .services-text {
+    flex: 1;
+    min-width: 20px;
+    max-width: 650px;
+  }
+
+  .services-text h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    color: #00ffff;
+    text-shadow: 0 0 15px #00ffff;
+    margin-bottom: 25px;
+  }
+
+  .services-text h1 .glitch {
+    position: relative;
+    color: #f9f9f9;
+    animation: glitch-anim 2s infinite;
+  }
+
+  @keyframes glitch-anim {
+    0% { text-shadow: 2px 0 #00ffff, -2px 0 #ff00ff; }
+    20% { text-shadow: -2px 0 #00ffff, 2px 0 #ff00ff; }
+    40% { text-shadow: 2px 2px #00ffff, -2px -2px #ff00ff; }
+    60% { text-shadow: -2px 2px #00ffff, 2px -2px #ff00ff; }
+    80% { text-shadow: 2px 0 #00ffff, -2px 0 #ff00ff; }
+    100% { text-shadow: -2px 0 #00ffff, 2px 0 #ff00ff; }
+  }
+
+  .services-text p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #a0f0f0;
+    margin-bottom: 35px;
+    letter-spacing: 0.7px;
+  }
+
+  .services-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .services-cta button {
+    padding: 20px 22px;
+    font-size: 16px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #00ffe0, #00b8ff);
+    color: #000;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    box-shadow: 0 0 15px rgba(0, 255, 200, 0.4);
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .services-cta button:hover {
+    background: #00b8ff;
+    box-shadow: 0 0 30px #00ffe0;
+  }
+
+  #services-lottie {
+    flex: 1;
+    min-width: 320px;
+    max-width: 400px;
+    height: 400px;
+    filter: drop-shadow(0 0 15px #00ffff);
+  }
+
+  @media (max-width: 768px) {
+    .services-hero {
+      flex-direction: column-reverse;
+      text-align: center;
+      padding: 60px 15px;
+      gap: 30px;
+    }
+
+    #services-lottie {
+      height: 280px;
+      max-width: 100%;
+      margin-bottom: 25px;
+    }
+
+    .services-cta {
+      justify-content: center;
+    }
+  }
+
+
+
+  .departments-section {
+    background-color: #010101;
+    padding: 200px 50px;
+    font-family: 'Exo 2', monospace;
+    color: #f9f9f9;
+    text-align: center;
+  }
+
+  .departments-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 80px;
+    text-shadow: 0 0 1px #f9f9f9;
+  }
+
+  .tiles-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 100px;
+    max-width: 1000px;
+    margin: 0 auto 60px auto;
+  }
+
+  .department-tile {
+    background: rgba(249, 249, 249, 0.05);
+    border: 1px solid #f9f9f9;
+    border-radius: 20px;
+    padding: 30px 15px;
+    transition: all 0.4s ease;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 8px rgba(249, 249, 249, 0.2);
+    cursor: pointer;
+  }
+
+  .department-tile:hover {
+    background: rgba(249, 249, 249, 0.1);
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 0 10px #f9f9f9;
+  }
+
+  .department-tile i {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    display: block;
+    color: #f9f9f9;
+  }
+
+  .department-tile span {
+    font-size: 1rem;
+    letter-spacing: 1px;
+  }
+
+  .cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    flex-wrap: wrap;
+  }
+
+  .cta-buttons a {
+    padding: 15px 30px;
+    border: 1px solid #f9f9f9;
+    color: #f9f9f9;
+    background: transparent;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 5px #f9f9f9;
+  }
+
+  .cta-buttons a:hover {
+    background-color: #f9f9f9;
+    color: #010101;
+    box-shadow: 0 0 10px #f9f9f9;
+  }
+
+
+
+  .pt-block-11 {
+    background: #010101;
+    font-family: 'Exo 2', sans-serif;
+    color: #f9f9f9;
+  }
+
+  .solutions-section {
+    padding: 180px 80px;
+    text-align: center;
+    background-color: #010101;
+  }
+
+  .solutions-section h2 {
+    font-size: 2rem;
+    margin-bottom: 50px;
+    text-shadow: 0 0 2px #f9f9f9;
+  }
+
+  .tabs {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+  }
+
+  .tab-btn {
+    border: 1px solid #f9f9f9;
+    background: transparent;
+    color: #f9f9f9;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .tab-btn.active, .tab-btn:hover {
+    background: #f9f9f9;
+    color: #010101;
+    box-shadow: 0 0 10px #f9f9f9;
+  }
+
+  .swiper {
+    width: 100%;
+    max-width: 1100px;
+    padding-bottom: 60px;
+  }
+
+  .swiper-slide {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    border: 1px solid #f9f9f9;
+    min-height: 250px;
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    transition: all 0.4s ease;
+    cursor: grab;
+  }
+
+  .swiper-slide:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 0 20px #f9f9f9;
+  }
+
+  .service-title {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+    font-weight: bold;
+  }
+
+  .service-desc {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #ccc;
+    flex-grow: 1;
+  }
+
+  .swiper-pagination-bullet-active {
+    background: #f9f9f9 !important;
+  }
+
+  @media screen and (max-width: 768px) {
+    .swiper-slide {
+      min-height: 200px;
+      padding: 25px 20px;
+    }
+  }
+
+
+
+  .before-after-section {
+    padding: 100px 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    color: #f9f9f9;
+    font-family: 'Exo 2', sans-serif;
+    background-color: #010101;
+    text-align: center;
+  }
+
+  .before-after-section h2 {
+    font-size: 2.4rem;
+    margin-bottom: 60px;
+    text-shadow: 0 0 8px #f9f9f9aa;
+  }
+
+  .timeline-container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .timeline-card {
+    display: flex;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    border: 1px solid #f9f9f9;
+    padding: 30px 40px;
+    box-shadow: 0 0 15px rgba(249, 249, 249, 0.15);
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease;
+  }
+
+  .timeline-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px #f9f9f9;
+  }
+
+  .step {
+    flex: 1;
+    padding: 0 20px;
+  }
+
+  .step h3 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    color: #00ffe7;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+  }
+
+  .step.problem h3 {
+    color: #ff4c60;
+  }
+  .step.solution h3 {
+    color: #ffd54f;
+  }
+  .step.results h3 {
+    color: #4aff87;
+  }
+
+  .step p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #ccc;
+  }
+
+  /* Vertical separators */
+  .timeline-card .step:not(:last-child) {
+    border-right: 1.5px solid #f9f9f9aa;
+  }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .timeline-card {
+      flex-direction: column;
+      padding: 30px 25px;
+    }
+    .timeline-card .step {
+      padding: 20px 0;
+      border-right: none !important;
+      border-bottom: 1.5px solid #f9f9f9aa;
+    }
+    .timeline-card .step:last-child {
+      border-bottom: none;
+    }
+  }
+
+
+
+  .pt-block-19 {
+    background: #010101;
+    color: #f9f9f9;
+    font-family: 'Exo 2', sans-serif;
+  }
+
+  .how-it-works {
+    max-width: 1000px;
+    margin: 60px auto;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .how-it-works h2 {
+    font-size: 2.8rem;
+    color: #f9f9f9;
+    margin-bottom: 60px;
+  }
+
+  .timeline {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    gap: 30px;
+  }
+
+  /* horizontal line behind steps */
+  .timeline::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    right: 5%;
+    height: 3px;
+    background: #f9f9f9;
+    opacity: 0.3;
+    transform: translateY(-50%);
+    border-radius: 2px;
+    z-index: 1;
+  }
+
+  .step {
+    background: #111;
+    border: 2px solid #f9f9f9; /* Updated border color */
+    border-radius: 14px;
+    padding: 25px 20px 30px;
+    width: 22%;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 2;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: default;
+  }
+
+  .step:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 0 20px #0affff;
+  }
+
+  .circle {
+    background: #f9f9f9;
+    color: #010101;
+    font-weight: 900;
+    font-size: 1.6rem;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    margin: 0 auto 15px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 12px #0affff;
+    user-select: none;
+  }
+
+  .step h3 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    color: #f9f9f9;
+  }
+
+  .step p {
+    font-size: 1rem;
+    color: #ddd;
+    line-height: 1.5;
+  }
+
+  /* Responsive for mobile */
+  @media (max-width: 768px) {
+    .timeline {
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+    }
+    .step {
+      width: 80%;
+    }
+    .timeline::before {
+      display: none;
+    }
+  }
+
+
+
+  .build-section {
+    background-color: #010101;
+    color: #f9f9f9;
+    font-family: 'Exo 2', sans-serif;
+    padding: 100px 20px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .build-section::before {
+    content: '';
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at center, rgba(249, 249, 249, 0.04) 0%, transparent 70%);
+    animation: spinGlow 25s linear infinite;
+    z-index: 0;
+    top: -50%;
+    left: -50%;
+  }
+
+  @keyframes spinGlow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  .build-box {
+    position: relative;
+    background: rgba(249, 249, 249, 0.04);
+    border: 1px solid rgba(249, 249, 249, 0.15);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    padding: 70px 50px;
+    max-width: 750px;
+    width: 90%;
+    box-shadow: 0 0 40px rgba(249, 249, 249, 0.1);
+    z-index: 1;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .build-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 60px rgba(249, 249, 249, 0.2);
+  }
+
+  .build-box h2 {
+    font-size:
+    margin-bottom: 15px;
+    line-height: 1.3;
+    text-shadow: 0 0 1px #f9f9f9;
+  }
+
+  .build-box p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    opacity: 0.9;
+  }
+
+  .cta-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .cta-flex a {
+    text-decoration: none;
+    background-color: transparent;
+    border: 2px solid #f9f9f9;
+    color: #f9f9f9;
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    transition: all 0.3s ease;
+  }
+
+  .cta-flex a::before {
+    content: "";
+    position: absolute;
+    background-color: #f9f9f9;
+    width: 100%;
+    height: 100%;
+    left: -100%;
+    top: 0;
+    transition: left 0.3s ease;
+    z-index: -1;
+  }
+
+  .cta-flex a:hover::before {
+    left: 0;
+  }
+
+  .cta-flex a:hover {
+    color: #010101;
+  }
+
+  @media (max-width: 600px) {
+    .build-box {
+      padding: 50px 25px;
+    }
+
+    .build-box h2 {
+      font-size: 2rem;
+    }
+
+    .cta-flex a {
+      width: 100%;
+      text-align: center;
+    }
+  }
+
+  </style>
+</head>
+<body class="pt-body">
+  <header class="pt-navbar">
+  <div class="pt-nav-inner">
+    <a href="index.html" class="pt-brand">
+      <span class="pt-brand-dot"></span>
+      <span>PAVITRATECH</span>
+    </a>
+    <button class="pt-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="pt-nav-links" aria-label="Main navigation">
+      <a href="index.html" class="">Home</a><a href="inside-pavitratech.html" class="">Inside PavitraTech</a><a href="what-we-build.html" class="">What We Build</a><a href="solutions.html" class="active ">Solutions</a><a href="development.html" class="">Development</a><a href="case-study.html" class="">Case Study</a><a href="join-pavitratech.html" class="">Join Us</a><a href="connect-with-us.html" class="pt-nav-cta">Connect</a>
+    </nav>
+  </div>
+</header>
+  <main class="pt-main">
+    <div class="pt-section-wrap pt-block-1"><div style="position: relative; background-color: transparent; padding: 40px 20px; margin: 0 auto; overflow: hidden;">
+
+  <!-- Static, Visible Heading -->
+  <h1 style="
+    position: absolute;
+    top: 5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 25px;
+    font-family: 'Orbitron', sans-serif;
+    color: #f9f9f9;
+    z-index: 0;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0.8;
+    letter-spacing: 3px;
+  ">
+Solutions  </h1>
+
+  <!-- Spline Embed -->
+  <iframe 
+    src="https://my.spline.design/nexbotrobotcharacterconcept-m8USJprHNXCjJzPMZVEpRDEQ/" 
+    frameborder="0" 
+    width="90%" 
+    height="550px" 
+    style="display: block; border: none; background: transparent; margin: auto; position: relative; z-index: 1;">
+  </iframe>
+</div>
+
+<!-- Import Orbitron Font --></div>
+
+    <div class="pt-section-wrap pt-block-3"><!-- Include Lottie Script -->
+
+
+<!-- Google Font -->
+
+
+
+
+<section class="services-hero">
+  <div class="services-text">
+    <h1>
+      🚀 <span class="glitch">Smarter Systems.</span> Seamless Success.
+    </h1>
+    <p>
+      We build digital solutions that think, learn, and automate — so you scale effortlessly.<br>
+      From custom AI bots to full business automation systems, we make tech that actually works.
+    </p>
+    <div class="services-cta">
+      <button onclick="window.location.href='connect-with-us.html';">⚙️ Automate My Business</button>
+    
+    </div>
+  </div>
+
+  <div id="services-lottie"></div>
+</section></div>
+
+    <div class="pt-section-heading" data-aos="fade-up">
+    <h2>Solution by Department</h2>
+  </div>
+
+    <div class="pt-section-wrap pt-block-7"><section class="departments-section">
+
+  <div class="tiles-wrapper">
+    <div class="department-tile"><i>🧑‍💼</i><span>Human Resources</span></div>
+    <div class="department-tile"><i>💼</i><span>Sales</span></div>
+    <div class="department-tile"><i>⚙️</i><span>Operations</span></div>
+    <div class="department-tile"><i>💰</i><span>Finance</span></div>
+    <div class="department-tile"><i>📞</i><span>Customer Support</span></div>
+    <div class="department-tile"><i>🖥️</i><span>Assistant</span></div>
+  </div>
+
+  <div class="cta-buttons">
+    <a href="connect-with-us.html">📊 Optimize Your Department</a>
+    <a href="connect-with-us.html">🚀 Book a Custom Demo</a>
+  </div>
+</section></div>
+
+    <div class="pt-section-heading" data-aos="fade-up">
+    <h2>What We Offer- AI Powered Business Solutions</h2>
+  </div>
+
+    <div class="pt-section-wrap pt-block-11"><!-- Swiper CSS -->
+
+
+<!-- Fonts -->
+
+
+
+
+<section class="solutions-section">
+
+
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="ai">🔹 AI Solutions</button>
+    <button class="tab-btn" data-tab="automation">🔹 Digital Automation</button>
+    <button class="tab-btn" data-tab="smart">🔹 Smart Ops Tools</button>
+  </div>
+
+  <!-- Swiper Containers -->
+  <div class="swiper-container-wrap">
+    <!-- AI Solutions -->
+    <div class="swiper mySwiper tab-content" id="ai">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="service-title">🤖 AI Chatbot</div>
+          <div class="service-desc">24/7 intelligent chatbot for customer support, sales, and lead gen – tailored to your brand’s voice.</div>
+        </div>
+        <div class="swiper-slide">
+          <div class="service-title">🧠 AI Sales Agent</div>
+          <div class="service-desc">Automated conversational sales agents that close deals, follow up, and drive conversions.</div>
+        </div>
+        <div class="swiper-slide">
+          <div class="service-title">🗂 Intelligent Document Classifier</div>
+          <div class="service-desc">Sort, label, and route your documents with zero manual effort using machine learning.</div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <!-- Digital Automation -->
+    <div class="swiper mySwiper tab-content" id="automation" style="display:none">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="service-title">📄 Auto Form Generator</div>
+          <div class="service-desc">Generate dynamic web forms that adapt based on user inputs using AI logic trees.</div>
+        </div>
+        <div class="swiper-slide">
+          <div class="service-title">📧 Email Workflow Automation</div>
+          <div class="service-desc">Trigger-based email journeys for onboarding, sales, and internal communications.</div>
+        </div>
+        <div class="swiper-slide">
+          <div class="service-title">📋 Task Auto-Scheduler</div>
+          <div class="service-desc">AI-driven tools that assign tasks based on availability, deadlines, and workload.</div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <!-- Smart Ops Tools -->
+    <div class="swiper mySwiper tab-content" id="smart" style="display:none">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="service-title">📦 Smart Inventory Manager</div>
+          <div class="service-desc">Track stock, predict shortages, and auto-reorder items with smart forecasting tools.</div>
+        </div>
+        <div class="swiper-slide">
+          <div class="service-title">🧾 Digital Expense Tracker</div>
+          <div class="service-desc">Auto-scan receipts, categorize spends, and analyze financial data visually.</div>
+        </div>
+        <div class="swiper-slide">
+          <div class="service-title">📊 Realtime KPI Dashboards</div>
+          <div class="service-desc">Live analytics dashboards tailored to business functions – from sales to HR.</div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Swiper JS --></div>
+
+    <div class="pt-section-heading" data-aos="fade-up">
+    <h2>Before & After Results - Real Transformation Stories</h2>
+  </div>
+
+    <div class="pt-section-wrap pt-block-15"><!-- Before & After Results Section -->
+<section class="before-after-section">
+  
+  <div class="timeline-container">
+    
+    <div class="timeline-card">
+      <div class="step problem">
+        <h3>Problem</h3>
+        <p>Client was struggling with low customer engagement and inefficient manual workflows.</p>
+      </div>
+      <div class="step solution">
+        <h3>Solution</h3>
+        <p>Implemented AI-powered chatbots and automated digital workflows to streamline operations.</p>
+      </div>
+      <div class="step results">
+        <h3>Results</h3>
+        <p>Increased customer interaction by 70% and reduced manual task time by 60% within 3 months.</p>
+      </div>
+    </div>
+
+    <div class="timeline-card">
+      <div class="step problem">
+        <h3>Problem</h3>
+        <p>Inventory management was error-prone causing stockouts and lost sales.</p>
+      </div>
+      <div class="step solution">
+        <h3>Solution</h3>
+        <p>Deployed smart inventory tracking with predictive restocking alerts using AI analytics.</p>
+      </div>
+      <div class="step results">
+        <h3>Results</h3>
+        <p>Reduced stockouts by 85% and increased sales by 25% in six months.</p>
+      </div>
+    </div>
+
+    <div class="timeline-card">
+      <div class="step problem">
+        <h3>Problem</h3>
+        <p>Manual expense tracking caused delays and errors in finance reporting.</p>
+      </div>
+      <div class="step solution">
+        <h3>Solution</h3>
+        <p>Automated receipt scanning and categorized expenses with digital tools.</p>
+      </div>
+      <div class="step results">
+        <h3>Results</h3>
+        <p>Finance reporting accuracy improved by 90% and time saved per report cut by half.</p>
+      </div>
+    </div>
+
+  </div>
+</section></div>
+
+    <div class="pt-section-heading" data-aos="fade-up">
+    <h2>How It Works - From Problem to Automation</h2>
+  </div>
+
+    <div class="pt-section-wrap pt-block-19"><section class="how-it-works">
+
+  <div class="timeline">
+    <div class="step">
+      <div class="circle">1</div>
+      <h3>Consult</h3>
+      <p>Understand your business challenges and goals.</p>
+    </div>
+    <div class="step">
+      <div class="circle">2</div>
+      <h3>Design</h3>
+      <p>Create tailored solutions aligned with your vision.</p>
+    </div>
+    <div class="step">
+      <div class="circle">3</div>
+      <h3>Build</h3>
+      <p>Develop robust and scalable systems.</p>
+    </div>
+    <div class="step">
+      <div class="circle">4</div>
+      <h3>Deploy + Train</h3>
+      <p>Launch solution and train your team for smooth adoption.</p>
+    </div>
+  </div>
+</section></div>
+
+    <div class="pt-section-wrap pt-block-21"><!-- Fonts -->
+
+
+
+
+<section class="build-section">
+  <div class="build-box">
+    <h3>Still scrolling? Let’s change that.</h3>
+    <p>Book a 15-min brain date with our founder.</p>
+    <div class="cta-flex">
+      <a href="connect-with-us.html" target="_blank">🧠 Book a Strategy Call</a>
+      <a href="https://wa.me/7667910342" target="_blank">💬 Let’s Talk on WhatsApp</a>
+    </div>
+  </div>
+</section></div>
+  </main>
+  <footer class="pt-footer">
+  <div class="pt-footer-grid">
+    <div class="pt-footer-col">
+      <div class="pt-brand pt-footer-brand"><span class="pt-brand-dot"></span><span>PAVITRATECH</span></div>
+      <p>Bold Tech for Brave Brands. Building next-gen websites, AI agents, cybersecurity, and scalable digital ecosystems.</p>
+    </div>
+    <div class="pt-footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="inside-pavitratech.html">Inside PavitraTech</a></li>
+        <li><a href="what-we-build.html">What We Build</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="development.html">Development</a></li>
+      </ul>
+    </div>
+    <div class="pt-footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="case-study.html">Case Studies</a></li>
+        <li><a href="join-pavitratech.html">Join PavitraTech</a></li>
+        <li><a href="connect-with-us.html">Connect With Us</a></li>
+        <li><a href="terms.html">Privacy Policy &amp; Terms</a></li>
+      </ul>
+    </div>
+    <div class="pt-footer-col">
+      <h4>Work Lounge</h4>
+      <p>C Block, Noida Sector 44,<br>Uttar Pradesh - 201301</p>
+      <p><a href="mailto:ceo@pavitratech.com">ceo@pavitratech.com</a><br><a href="mailto:grow@pavitratech.com">grow@pavitratech.com</a></p>
+      <p><a href="tel:+917667910342">+91 7667910342</a> • <a href="tel:+917091731922">+91 7091731922</a></p>
+    </div>
+  </div>
+  <div class="pt-footer-bottom">
+    <span>© 2026 PavitraTech. All rights reserved.</span>
+    <div class="pt-footer-socials">
+      <a href="https://in.linkedin.com/company/pavitra-tech" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://x.com/pavitra_tech" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.instagram.com/pavitratech/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+  </div>
+</footer>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.7.4/lottie.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script src="scripts.js"></script>
+  <script>
+(function(){
+lottie.loadAnimation({
+    container: document.getElementById('services-lottie'),
+    renderer: 'svg',
+    loop: true,
+    autoplay: true,
+    path: 'https://assets3.lottiefiles.com/packages/lf20_jcikwtux.json' // Use any AI/automation themed Lottie here
+  });
+})();
+</script>
+  <script>
+(function(){
+const tabs = document.querySelectorAll('.tab-btn');
+  const contents = document.querySelectorAll('.tab-content');
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      contents.forEach(c => c.style.display = 'none');
+      tab.classList.add('active');
+      document.getElementById(tab.dataset.tab).style.display = 'block';
+    });
+  });
+
+  // Init all Swipers
+  document.querySelectorAll('.mySwiper').forEach(swiperEl => {
+    new Swiper(swiperEl, {
+      slidesPerView: 1.1,
+      spaceBetween: 30,
+      pagination: {
+        el: swiperEl.querySelector('.swiper-pagination'),
+        clickable: true,
+      },
+      breakpoints: {
+        768: { slidesPerView: 2 },
+        1024: { slidesPerView: 3 }
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>

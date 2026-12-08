@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Studies | PavitraTech</title>
+  <meta name="description" content="PavitraTech — Bold Tech for Brave Brands. Websites, AI Automation, Cybersecurity, and Digital Ecosystems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Share+Tech+Mono&display=swap" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+
+
+
+
+
+  
+
+  .case-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+  }
+
+  .case-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    max-width: 380px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+    transition: all 0.4s ease;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transform: translateY(20px);
+    opacity: 0;
+  }
+
+  .case-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .case-card img {
+    border-radius: 12px;
+    width: 100%;
+    border: 1px solid #222;
+  }
+
+  .case-card h3 {
+    font-size: 1.8rem;
+    margin-top: 20px;
+    border-bottom: 2px solid #f9f9f9;
+    display: inline-block;
+  }
+
+  .case-card p {
+    font-size: 1rem;
+    color: #bbb;
+    margin: 15px 0;
+  }
+
+  .case-card ul {
+    text-align: left;
+    padding-left: 20px;
+    color: #ccc;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .case-card .stats {
+    margin-top: 15px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.05rem;
+  }
+
+  /* Fade-in animation */
+  @keyframes fadeInUp {
+    0% {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  .fade-in {
+    animation: fadeInUp 1.2s ease forwards;
+    animation-delay: 0.2s;
+  }
+
+  @media (max-width: 768px) {
+    .case-cards {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    section h2 {
+      font-size: 2rem !important;
+    }
+
+    section p {
+      font-size: 1rem !important;
+    }
+  }
+
+
+
+  
+
+  .case-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+  }
+
+  .case-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    max-width: 380px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+    transition: all 0.4s ease;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transform: translateY(20px);
+    opacity: 0;
+  }
+
+  .case-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .case-card img {
+    border-radius: 12px;
+    width: 100%;
+    border: 1px solid #222;
+  }
+
+  .case-card h3 {
+    font-size: 1.8rem;
+    margin-top: 20px;
+    border-bottom: 2px solid #f9f9f9;
+    display: inline-block;
+  }
+
+  .case-card p {
+    font-size: 1rem;
+    color: #bbb;
+    margin: 15px 0;
+  }
+
+  .case-card ul {
+    text-align: left;
+    padding-left: 20px;
+    color: #ccc;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .case-card .stats {
+    margin-top: 15px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.05rem;
+  }
+
+  /* Fade-in animation */
+  @keyframes fadeInUp {
+    0% {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  .fade-in {
+    animation: fadeInUp 1.2s ease forwards;
+    animation-delay: 0.2s;
+  }
+
+  @media (max-width: 768px) {
+    .case-cards {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    section h2 {
+      font-size: 2rem !important;
+    }
+
+    section p {
+      font-size: 1rem !important;
+    }
+  }
+
+  </style>
+</head>
+<body class="pt-body">
+  <header class="pt-navbar">
+  <div class="pt-nav-inner">
+    <a href="index.html" class="pt-brand">
+      <span class="pt-brand-dot"></span>
+      <span>PAVITRATECH</span>
+    </a>
+    <button class="pt-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="pt-nav-links" aria-label="Main navigation">
+      <a href="index.html" class="">Home</a><a href="inside-pavitratech.html" class="">Inside PavitraTech</a><a href="what-we-build.html" class="">What We Build</a><a href="solutions.html" class="">Solutions</a><a href="development.html" class="">Development</a><a href="case-study.html" class="active ">Case Study</a><a href="join-pavitratech.html" class="">Join Us</a><a href="connect-with-us.html" class="pt-nav-cta">Connect</a>
+    </nav>
+  </div>
+</header>
+  <main class="pt-main">
+    <div class="pt-section-wrap pt-block-1"><div style="position: relative; background-color: transparent; padding: 40px 20px; margin: 0 auto; overflow: hidden;">
+
+  <!-- Static, Visible Heading -->
+  <h1 style="
+    position: absolute;
+    top: 5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 25px;
+    font-family: 'Orbitron', sans-serif;
+    color: #f9f9f9;
+    z-index: 0;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0.8;
+    letter-spacing: 3px;
+  ">
+Case-Study  </h1>
+
+  <!-- Spline Embed -->
+  <iframe 
+    src="https://my.spline.design/nexbotrobotcharacterconcept-m8USJprHNXCjJzPMZVEpRDEQ/" 
+    frameborder="0" 
+    width="90%" 
+    height="550px" 
+    style="display: block; border: none; background: transparent; margin: auto; position: relative; z-index: 1;">
+  </iframe>
+</div>
+
+<!-- Import Orbitron Font --></div>
+
+    <div class="pt-section-heading" data-aos="fade-up">
+    <h2>Case - Study</h2>
+  </div>
+
+    <div class="pt-section-wrap pt-block-6"><!-- CyberAcads Case Study Showcase -->
+<section class="cyberacads-case" style="background-color: #010101; color: #f9f9f9; font-family: 'Exo 2', sans-serif; padding: 60px 20px;">
+  <div style="max-width: 1200px; margin: auto; text-align: center;">
+    <p style="font-size: 1.1rem; color: #ccc; max-width: 700px; margin: auto; margin-bottom: 50px;">
+      Showcasing the power of design, development, and digital transformation. Here's how we empowered CyberAcads.
+    </p>
+
+    <div class="case-cards">
+      <div class="case-card fade-in">
+        <img src="assets/cyberacads-preview.svg" alt="CyberAcads Preview">
+        <h3>CyberAcads</h3>
+
+        <p>
+          A complete digital transformation for an ed-tech platform. From a plain academic portal to a future-ready education brand — here’s how we reimagined CyberAcads:
+        </p>
+
+        <ul>
+          <li>✨ <strong>Redesigned UI/UX:</strong> Dark-themed modern interface tailored for student engagement.</li>
+          <li>🤖 <strong>PavitraAI Chatbot:</strong> Answered FAQs, handled lead queries, and streamlined student support.</li>
+          <li>📲 <strong>Automated Onboarding:</strong> Seamless course selection + automated feedback collection with Google Forms & Sheets.</li>
+          <li>📊 <strong>CRM Integration:</strong> Connected with Google Sheets to build a lightweight lead & performance tracker.</li>
+          <li>📈 <strong>SEO + Performance:</strong> Optimized loading speed, reduced bounce rate, and improved search visibility.</li>
+          <li>🧠 <strong>Analytics Dashboards:</strong> Student feedback, course ratings, and engagement reports built using Google Looker Studio.</li>
+          <li>🔐 <strong>Cybersecurity Audit:</strong> Implemented basic OWASP compliance to prevent data leaks & spam registrations.</li>
+        </ul>
+
+        <p class="stats">
+          🚀 <span style="color: #00ffae;">+70% Qualified Leads</span> | <span style="color: #ff5555;">-45% Bounce Rate</span> | 🎯 <span style="color: #ffd700;">90% User Satisfaction</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Styles --></div>
+
+    <div class="pt-section-wrap pt-block-8"><!-- PavitraTech Case Study Showcase -->
+<section class="pavitratech-case" style="background-color: #010101; color: #f9f9f9; font-family: 'Exo 2', sans-serif; padding: 60px 20px;">
+  <div style="max-width: 1200px; margin: auto; text-align: center;">
+    <p style="font-size: 1.1rem; color: #ccc; max-width: 700px; margin: auto; margin-bottom: 50px;">
+      From revival to revolution — how PavitraTech turned into a next-gen digital powerhouse.
+    </p>
+
+    <div class="case-cards">
+      <div class="case-card fade-in">
+        <img src="assets/pavitratech-preview.svg" alt="PavitraTech Showcase">
+        <h3>PavitraTech</h3>
+
+        <p>
+          The evolution of PavitraTech itself — a story of revival, reinvention, and tech-powered rebirth. Here's how we turned our own brand into a flagship digital ecosystem:
+        </p>
+
+        <ul>
+          <li>🎨 <strong>Futuristic Web Design:</strong> Built with glassmorphism, 3D elements & parallax animation for immersive engagement.</li>
+          <li>🤖 <strong>PavitraAI Integration:</strong> Our proprietary chatbot handles queries, onboarding, and client support with smart flows.</li>
+          <li>🛠️ <strong>Modular Services Pages:</strong> Four verticals - Development, Solutions, Cybersecurity, Consultation - each with tailored CTAs.</li>
+          <li>⚙️ <strong>Legal & Business Tools:</strong> Included privacy policy generators, onboarding forms, and automated T&Cs for clients.</li>
+          <li>📈 <strong>Marketing Boost:</strong> SEO-first structure, Justdial integration, and Google indexing improved our lead inflow.</li>
+          <li>🚀 <strong>Scalable Foundation:</strong> Built to onboard clients across India, Fiji & New Zealand with ease.</li>
+        </ul>
+
+        <p class="stats">
+          🌍 <span style="color: #00ffae;">3+ Countries Targeted</span> | 📈 <span style="color: #ffd700;">Growth-Ready Architecture</span> | 💬 <span style="color: #ff5555;">Real-Time AI Support</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Styles --></div>
+  </main>
+  <footer class="pt-footer">
+  <div class="pt-footer-grid">
+    <div class="pt-footer-col">
+      <div class="pt-brand pt-footer-brand"><span class="pt-brand-dot"></span><span>PAVITRATECH</span></div>
+      <p>Bold Tech for Brave Brands. Building next-gen websites, AI agents, cybersecurity, and scalable digital ecosystems.</p>
+    </div>
+    <div class="pt-footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="inside-pavitratech.html">Inside PavitraTech</a></li>
+        <li><a href="what-we-build.html">What We Build</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="development.html">Development</a></li>
+      </ul>
+    </div>
+    <div class="pt-footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="case-study.html">Case Studies</a></li>
+        <li><a href="join-pavitratech.html">Join PavitraTech</a></li>
+        <li><a href="connect-with-us.html">Connect With Us</a></li>
+        <li><a href="terms.html">Privacy Policy &amp; Terms</a></li>
+      </ul>
+    </div>
+    <div class="pt-footer-col">
+      <h4>Work Lounge</h4>
+      <p>C Block, Noida Sector 44,<br>Uttar Pradesh - 201301</p>
+      <p><a href="mailto:ceo@pavitratech.com">ceo@pavitratech.com</a><br><a href="mailto:grow@pavitratech.com">grow@pavitratech.com</a></p>
+      <p><a href="tel:+917667910342">+91 7667910342</a> • <a href="tel:+917091731922">+91 7091731922</a></p>
+    </div>
+  </div>
+  <div class="pt-footer-bottom">
+    <span>© 2026 PavitraTech. All rights reserved.</span>
+    <div class="pt-footer-socials">
+      <a href="https://in.linkedin.com/company/pavitra-tech" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://x.com/pavitra_tech" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.instagram.com/pavitratech/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+  </div>
+</footer>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="scripts.js"></script>
+  
+</body>
+</html>

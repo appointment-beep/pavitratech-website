@@ -1,0 +1,1597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PavitraTech | Bold Tech for Brave Brands</title>
+  <meta name="description" content="PavitraTech — Bold Tech for Brave Brands. Websites, AI Automation, Cybersecurity, and Digital Ecosystems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Share+Tech+Mono&display=swap" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;800&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+
+  .spline-wrapper {
+    width: 100%;
+    height: 50vh; /* or set a fixed height like 700px */
+    overflow: hidden;
+    position: relative;
+  }
+
+  .spline-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    transform: translateY(20px); /* Adjust to push watermark out of view */
+  }
+
+
+
+  
+
+  .cta-button-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 0;
+    text-align: center;
+  }
+
+  .cta-button {
+    padding: 20px 22px;
+    font-size: 16px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #00ffe0, #00b8ff);
+    color: #000;
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 0 15px rgba(0, 255, 200, 0.4);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Exo 2', sans-serif;
+  }
+
+  .cta-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(0, 255, 200, 0.7);
+  }
+
+  /* Popup styles */
+  .form-popup {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .form-popup-content {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    padding: 40px;
+    max-width: 600px;
+    width: 90%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    position: relative;
+  }
+
+  .close-btn {
+    position: absolute;
+    top: 20px; right: 20px;
+    background: transparent;
+    border: none;
+    font-size: 3em;
+    color: #fff;
+    cursor: pointer;
+  }
+
+  .close-btn:hover {
+    color: #f44336;
+  }
+
+
+
+  .stats-section {
+    background-color: #010101;
+    color: #ffffff;
+    font-family: 'Exo 2', sans-serif;
+    text-align: center;
+    padding: 50px 20px;
+    perspective: 1000px;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 50px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .stat-item {
+    background: #121212;
+    border: 1px solid rgba(0, 247, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px 20px;
+    transition: all 0.4s ease, transform 0.3s ease;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(50px) scale(0.95);
+    will-change: transform;
+  }
+
+  .stat-item.visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  .stat-item:hover {
+    box-shadow: 0 0 15px #00f7ff88, 0 0 5px #00f7ff55;
+    transform: translateY(-5px) scale(1.03) rotateX(1deg) rotateY(1deg);
+    border-color: #00f7ff44;
+  }
+
+  .stat-icon {
+    font-size: 42px;
+    margin-bottom: 10px;
+    color: #00f7ff;
+    transition: transform 0.3s ease;
+  }
+
+  .stat-item:hover .stat-icon {
+    transform: scale(1.15);
+  }
+
+  .stat-number {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #ffffff;
+  }
+
+  .stat-label {
+    font-size: 16px;
+    color: #bbbbbb;
+  }
+
+
+
+  .pt-block-31 {
+    background: #010101;
+    font-family: 'Exo 2', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #f9f9f9;
+  }
+
+  .services-section {
+    padding: 100px 50px;
+    text-align: center;
+    background-color: #010101;
+  }
+
+  .services-section h2 {
+    font-size: 36px;
+    color: #f9f9f9;
+    margin-bottom: 40px;
+    font-weight: 700;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .service-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 30px 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(0, 255, 234, 0.05);
+    transition: all 0.4s ease, transform 0.2s ease;
+    cursor: pointer;
+    border: 1px solid rgba(0, 255, 234, 0.05);
+    perspective: 1000px;
+    transform-style: preserve-3d;
+  }
+
+  .service-card:hover {
+    background: rgba(0, 255, 255, 0.1);
+    transform: translateY(-10px) scale(1.03);
+    border: 1px solid #f9f9f9;
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+  }
+
+  .service-card .emoji {
+    font-size: 32px;
+    margin-bottom: 15px;
+  }
+
+  .service-card h3 {
+    color: #00ffe5;
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+
+  .service-card p {
+    font-size: 15px;
+    color: #ccc;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 768px) {
+    .services-section h2 {
+      font-size: 28px;
+    }
+
+    .service-card {
+      padding: 25px 15px;
+    }
+  }
+
+
+
+  .work-section {
+    background: linear-gradient(145deg, #010101, #010101);
+    padding: 50px 16px;
+    color: #f9f9f9;
+    font-family: 'Exo 2', monospace;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .work-section::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    left: -100px;
+    width: 300%;
+    height: 300%;
+    background: radial-gradient(circle, #010101 0%, transparent 60%);
+    animation: rotateBG 20s linear infinite;
+    z-index: 0;
+  }
+
+  @keyframes rotateBG {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  .terminal-box {
+    max-width: 950px;
+    margin: 0 auto;
+    background: rgba(0, 255, 171, 0.05);
+    border: 1px solid #f9f9f9;
+    border-radius: 20px;
+    padding: 40px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 7px #f9f9f9;
+    z-index: 2;
+    position: relative;
+    transform: perspective(1000px) rotateX(0deg) rotateY(0deg);
+    transition: transform 0.6s ease-in-out;
+  }
+
+  .terminal-box:hover {
+    transform: perspective(1000px) rotateX(10deg) rotateY(-1deg);
+  }
+
+  .terminal-line {
+    padding: 14px 0;
+    white-space: nowrap;
+    overflow: hidden;
+    border-left: px solid #00ffab;
+    font-size: 1.1rem;
+    width: 0;
+  }
+
+  .terminal-box:hover .terminal-line {
+    animation: typing 2s steps(60, end) forwards;
+  }
+
+  .terminal-box:hover .terminal-line:nth-child(2) {
+    animation-delay: 0.2s;
+  }
+
+  .terminal-box:hover .terminal-line:nth-child(3) {
+    animation-delay: 1s;
+  }
+
+  .terminal-box:hover .terminal-line:nth-child(4) {
+    animation-delay: 1.8s;
+  }
+
+  .terminal-box:hover .terminal-line:nth-child(5) {
+    animation-delay: 2.6s;
+  }
+
+  .terminal-box:hover .terminal-line:nth-child(6) {
+    animation-delay: 3.4s;
+  }
+
+  @keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+  }
+
+
+
+  .pt-block-37 {
+    background: #010101;
+    font-family: 'Exo 2', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #f9f9f9;
+  }
+
+  .services-section {
+    padding: 100px 50px;
+    text-align: center;
+    background-color: #010101;
+  }
+
+  .services-section h2 {
+    font-size: 36px;
+    color: #f9f9f9;
+    margin-bottom: 40px;
+    font-weight: 700;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .service-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 30px 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(0, 255, 234, 0.05);
+    transition: all 0.4s ease, transform 0.2s ease;
+    cursor: pointer;
+    border: 1px solid rgba(0, 255, 234, 0.05);
+    perspective: 1000px;
+    transform-style: preserve-3d;
+  }
+
+  .service-card:hover {
+    background: rgba(0, 255, 255, 0.1);
+    transform: translateY(-10px) scale(1.03);
+    border: 1px solid #00ffe5;
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+  }
+
+  .service-card .emoji {
+    font-size: 32px;
+    margin-bottom: 15px;
+  }
+
+  .service-card h3 {
+    color: #f9f9f9;
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+
+  .service-card p {
+    font-size: 15px;
+    color: #ccc;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 768px) {
+    .services-section h2 {
+      font-size: 28px;
+    }
+
+    .service-card {
+      padding: 25px 15px;
+    }
+  }
+
+
+
+    .pt-block-39 * {
+      box-sizing: border-box;
+    }
+
+    .pt-block-39 {
+      margin: 0;
+      font-family: 'Exo 2', sans-serif;
+      background: #010101;
+      color: #f9f9f9;
+      overflow-x: hidden;
+    }
+
+    .visionary-section {
+      position: relative;
+      padding: 100px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .visionary-glass {
+      display: flex;
+      flex-direction: column;
+      max-width: 900px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 24px;
+      backdrop-filter: blur(25px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 60px;
+      box-shadow: 0 0 40px rgba(0, 255, 170, 0.08);
+      transition: 0.4s ease-in-out;
+      z-index: 1;
+    }
+
+    .visionary-glass:hover {
+      transform: scale(1.01);
+      box-shadow: 0 0 60px rgba(0, 255, 180, 0.2);
+    }
+
+    .visionary-content {
+      width: 100%;
+    }
+
+    .visionary-content h2 {
+      font-size: 40px;
+      color: #f9f9f9;
+      margin-bottom: 20px;
+    }
+
+    .terminal-tag {
+      font-family: orbiton;
+      background: #010101;
+      color: #f9f9f9;
+      display: inline-block;
+      padding: 6px 10px;
+      font-size: 14px;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      box-shadow: 0 0 10px rgba(0, 255, 0, 0.2);
+    }
+
+    .visionary-quote {
+      font-size: 24px;
+      font-style: italic;
+      color: #ccc;
+      position: relative;
+      line-height: 1.6;
+      border-left: 4px solid #f9f9f9;
+      padding-left: 25px;
+      margin-bottom: 25px;
+    }
+
+    .visionary-quote::before {
+      content: '“';
+      font-size: 100px;
+      position: absolute;
+      top: -40px;
+      left: -30px;
+      color: #f9f9f9;
+      opacity: 0.1;
+    }
+
+    .visionary-author {
+      margin-top: 10px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #00ffa3;
+    }
+
+    .visionary-mission {
+      font-size: 17px;
+      line-height: 1.7;
+      color: #f9f9f9;
+      margin-top: 20px;
+    }
+
+    .particles {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: radial-gradient(circle, rgba(0,255,170,0.2) 1px, transparent 1px);
+      background-size: 60px 60px;
+      opacity: 0.05;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    @media (max-width: 900px) {
+      .visionary-glass {
+        padding: 40px;
+        text-align: center;
+      }
+
+      .visionary-quote {
+        border-left: none;
+        border-top: 3px solid #00ff94;
+        padding-left: 0;
+        padding-top: 20px;
+      }
+
+      .visionary-quote::before {
+        top: -20px;
+        left: 10px;
+      }
+    }
+  
+
+
+  .spline-wrapper {
+    width: 100%;
+    height: 50vh; /* or set a fixed height like 700px */
+    overflow: hidden;
+    position: relative;
+  }
+
+  .spline-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    transform: translateY(20px); /* Adjust to push watermark out of view */
+  }
+
+
+
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  position: relative;
+}
+
+.chat-bubble {
+  max-width: 50%;
+  padding: 20px 30px;
+  border-radius: 20px;
+  background: rgba(0, 255, 200, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid #f9f9f9;
+  color: #f9f9f9;
+  font-size: 1.2rem;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: transform 0.6s ease, opacity 0.6s ease;
+  overflow-wrap: break-word;
+  white-space: pre-line;
+}
+
+.client {
+  align-self: flex-start;
+  background: rgba(0, 255, 255, 0.08);
+  border-left: 4px solid #f9f9f9;
+}
+
+.pavitra {
+  align-self: flex-end;
+  background: rgba(0, 255, 100, 0.08);
+  border-right: 4px solid #f9f9f9;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .chat-bubble {
+    max-width: 90%;
+    font-size: 1rem;
+  }
+}
+
+
+
+  .industries-section {
+    background-color: #010101;
+    padding: 200px 50px;
+    font-family: 'exo 2', monospace;
+    color: #f9f9f9;
+    text-align: center;
+  }
+
+  .industries-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 80px;
+    text-shadow: 0 0 1px #f9f9f9;
+  }
+
+  .tiles-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 100px;
+    max-width: 1000px;
+    margin: 0 auto 60px auto;
+  }
+
+  .industry-tile {
+    background: rgba(249, 249, 249, 0.05);
+    border: 1px solid #f9f9f9;
+    border-radius: 20px;
+    padding: 30px 15px;
+    transition: all 0.4s ease;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 8px rgba(249, 249, 249, 0.2);
+    cursor: pointer;
+  }
+
+  .industry-tile:hover {
+    background: rgba(249, 249, 249, 0.1);
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 0 10px #f9f9f9;
+  }
+
+  .industry-tile i {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    display: block;
+    color: #f9f9f9;
+  }
+
+  .industry-tile span {
+    font-size: 1rem;
+    letter-spacing: 1px;
+  }
+
+  .cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    flex-wrap: wrap;
+  }
+
+  .cta-buttons a {
+    padding: 15px 30px;
+    border: 1px solid #f9f9f9;
+    color: #f9f9f9;
+    background: transparent;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 5px #f9f9f9;
+  }
+
+  .cta-buttons a:hover {
+    background-color: #f9f9f9;
+    color: #010101;
+    box-shadow: 0 0 10px #f9f9f9;
+  }
+
+
+
+
+  .clean-pricing {
+    background-color: #010101;
+    color: #f9f9f9;
+    padding: 100px 20px;
+    font-family: 'Exo 2', sans-serif;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .clean-pricing h2 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 8px #f9f9f9;
+  }
+
+  .clean-pricing p.subtext {
+    opacity: 0.7;
+    font-size: 1.2rem;
+    margin-bottom: 60px;
+  }
+
+  .pricing-tier-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .tier-card {
+    background: rgba(249, 249, 249, 0.03);
+    border: 1px solid rgba(249, 249, 249, 0.15);
+    border-radius: 18px;
+    padding: 40px 25px;
+    backdrop-filter: blur(10px);
+    transition: all 0.5s ease;
+    box-shadow: 0 0 10px rgba(249, 249, 249, 0.05);
+    transform: scale(1);
+  }
+
+  /* Middle card is larger */
+  .tier-card:nth-child(2) {
+    transform: scale(1.1);
+    z-index: 1;
+  }
+
+  /* Glass hover effect */
+  .tier-card:hover {
+    backdrop-filter: blur(25px);
+    box-shadow: 0 0 25px rgba(249, 249, 249, 0.25);
+    border: 1px solid #f9f9f9;
+    transform: scale(1.05);
+  }
+
+  .tier-card .emoji {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    display: block;
+  }
+
+  .tier-card h3 {
+    font-size: 1.7rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .tier-card p {
+    font-size: 1rem;
+    opacity: 0.85;
+    margin-bottom: 20px;
+  }
+
+  .tier-card ul {
+    text-align: left;
+    margin: 20px auto;
+    padding-left: 20px;
+    max-width: 250px;
+  }
+
+  .tier-card ul li {
+    margin-bottom: 10px;
+    list-style: disc;
+    opacity: 0.9;
+    font-size: 0.95rem;
+  }
+
+  .tier-card a.button {
+    display: inline-block;
+    background: transparent;
+    border: 1px solid #f9f9f9;
+    color: #f9f9f9;
+    padding: 12px 26px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 1rem;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: 0.3s;
+  }
+
+  .tier-card a.button:hover {
+    background-color: #f9f9f9;
+    color: #010101;
+  }
+
+  @media (max-width: 768px) {
+    .tier-card:nth-child(2) {
+      transform: scale(1);
+    }
+  }
+
+
+
+  .build-section {
+    background-color: #010101;
+    color: #f9f9f9;
+    font-family: 'Exo 2', sans-serif;
+    padding: 100px 20px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .build-section::before {
+    content: '';
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at center, rgba(249, 249, 249, 0.04) 0%, transparent 70%);
+    animation: spinGlow 25s linear infinite;
+    z-index: 0;
+    top: -50%;
+    left: -50%;
+  }
+
+  @keyframes spinGlow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  .build-box {
+    position: relative;
+    background: rgba(249, 249, 249, 0.04);
+    border: 1px solid rgba(249, 249, 249, 0.15);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    padding: 70px 50px;
+    max-width: 750px;
+    width: 90%;
+    box-shadow: 0 0 40px rgba(249, 249, 249, 0.1);
+    z-index: 1;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .build-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 60px rgba(249, 249, 249, 0.2);
+  }
+
+  .build-box h2 {
+    font-size:
+    margin-bottom: 15px;
+    line-height: 1.3;
+    text-shadow: 0 0 1px #f9f9f9;
+  }
+
+  .build-box p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    opacity: 0.9;
+  }
+
+  .cta-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .cta-flex a {
+    text-decoration: none;
+    background-color: transparent;
+    border: 2px solid #f9f9f9;
+    color: #f9f9f9;
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    transition: all 0.3s ease;
+  }
+
+  .cta-flex a::before {
+    content: "";
+    position: absolute;
+    background-color: #f9f9f9;
+    width: 100%;
+    height: 100%;
+    left: -100%;
+    top: 0;
+    transition: left 0.3s ease;
+    z-index: -1;
+  }
+
+  .cta-flex a:hover::before {
+    left: 0;
+  }
+
+  .cta-flex a:hover {
+    color: #010101;
+  }
+
+  @media (max-width: 600px) {
+    .build-box {
+      padding: 50px 25px;
+    }
+
+    .build-box h2 {
+      font-size: 2rem;
+    }
+
+    .cta-flex a {
+      width: 100%;
+      text-align: center;
+    }
+  }
+
+  </style>
+</head>
+<body class="pt-body">
+  <header class="pt-navbar">
+  <div class="pt-nav-inner">
+    <a href="index.html" class="pt-brand">
+      <span class="pt-brand-dot"></span>
+      <span>PAVITRATECH</span>
+    </a>
+    <button class="pt-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="pt-nav-links" aria-label="Main navigation">
+      <a href="index.html" class="active ">Home</a><a href="inside-pavitratech.html" class="">Inside PavitraTech</a><a href="what-we-build.html" class="">What We Build</a><a href="solutions.html" class="">Solutions</a><a href="development.html" class="">Development</a><a href="case-study.html" class="">Case Study</a><a href="join-pavitratech.html" class="">Join Us</a><a href="connect-with-us.html" class="pt-nav-cta">Connect</a>
+    </nav>
+  </div>
+</header>
+  <main class="pt-main">
+    <section class="pt-hero-row">
+        <div class="pt-hero-left"><div class="pt-ekit-heading" data-aos="fade-up">
+    <h2>Bold Tech for  <span class="pt-accent">Brave Brands</span></h2>
+    
+  </div></div>
+        <div class="pt-hero-right pt-block-5"><div class="spline-wrapper">
+  <iframe src="https://my.spline.design/greetingrobot-LErDpTm2ynfz3k0aV0AvSaUd/" allowfullscreen></iframe>
+</div></div>
+      </section>
+
+    <div class="pt-dual-header" data-aos="fade-up">
+    <h2>“Where Future-Tech Meets Pure Innovation”</h2>
+    <p>Crafting experiences, not just websites. Building brains, not just bots.</p>
+  </div>
+
+    <div class="pt-section-wrap pt-block-9"><!-- CTA Button Wrapper -->
+<div class="cta-button-wrapper">
+  <button id="openFormBtn" class="cta-button">Let's Build Somthing Wild!</button>
+</div>
+
+<!-- Popup Form (hidden by default) -->
+<div id="contactFormPopup" class="form-popup" style="display:none;">
+  <div class="form-popup-content">
+    <button class="close-btn" id="closeFormBtn">&times;</button>
+    <div id="fluentFormContainer">
+      <form class="pt-form pt-popup-form" data-form-name="Quick Project Inquiry">
+      <h3 class="pt-form-title">Let's Build Something Wild!</h3>
+      <p class="pt-form-sub">Tell us what you want to build and we'll get right back to you.</p>
+      <div class="pt-field"><label>Your Name</label><input type="text" name="name" required placeholder="Alex Rivera"></div>
+      <div class="pt-field"><label>Email Address</label><input type="email" name="email" required placeholder="you@company.com"></div>
+      <div class="pt-field"><label>What are we building?</label><input type="text" name="project" required placeholder="AI Chatbot, Website, SaaS, Automation..."></div>
+      <div class="pt-field"><label>Details</label><textarea name="message" rows="3" placeholder="Timeline, goals, or any cool ideas..."></textarea></div>
+      <button type="submit" class="pt-submit-btn">Send Inquiry →</button>
+      <div class="pt-form-status" aria-live="polite"></div>
+    </form>
+    </div>
+  </div>
+</div>
+
+<!-- Button & Popup Styling -->
+
+
+<!-- Popup functionality --></div>
+
+    <div class="pt-ekit-heading" data-aos="fade-up">
+    <h2>We're Not the Tech You Ignore on  <span class="pt-accent">LinkedIn!</span></h2>
+    <p class="pt-ekit-sub">What Makes Us Different?</p>
+  </div>
+
+    <section class="pt-flip-showcase">
+        <div class="pt-flip-col"><div class="pt-flip-card" tabindex="0">
+    <div class="pt-flip-inner">
+      <div class="pt-flip-front">
+        <div class="pt-flip-icon">⚡</div>
+        <h3>We build future-ready</h3>
+      </div>
+      <div class="pt-flip-back">
+        <h3>Not 2020-ready.</h3>
+      </div>
+    </div>
+  </div><div class="pt-flip-card" tabindex="0">
+    <div class="pt-flip-inner">
+      <div class="pt-flip-front">
+        <div class="pt-flip-icon">⚡</div>
+        <h3>We craft experiences</h3>
+      </div>
+      <div class="pt-flip-back">
+        <h3> Don’t do templates.</h3>
+      </div>
+    </div>
+  </div></div>
+        <div class="pt-flip-center pt-block-17"><div style="background-color: transparent; padding: 0; margin: 0;">
+  <iframe 
+    src="https://my.spline.design/nexbotrobotcharacterconcept-m8USJprHNXCjJzPMZVEpRDEQ/" 
+    frameborder="0" 
+    width="90%" 
+    height="550px" 
+    style="display: block; border: none; background: transparent;">
+  </iframe>
+</div></div>
+        <div class="pt-flip-col"><div class="pt-flip-card" tabindex="0">
+    <div class="pt-flip-inner">
+      <div class="pt-flip-front">
+        <div class="pt-flip-icon">⚡</div>
+        <h3>AI + Human Touch</h3>
+      </div>
+      <div class="pt-flip-back">
+        <h3>PavitraTech.</h3>
+      </div>
+    </div>
+  </div><div class="pt-flip-card" tabindex="0">
+    <div class="pt-flip-inner">
+      <div class="pt-flip-front">
+        <div class="pt-flip-icon">⚡</div>
+        <h3> Just results</h3>
+      </div>
+      <div class="pt-flip-back">
+        <h3>No fluff.</h3>
+      </div>
+    </div>
+  </div></div>
+      </section>
+
+    <div class="pt-ekit-heading" data-aos="fade-up">
+    <h2>Stats that Hit <span class="pt-accent">Hard!</span></h2>
+    
+  </div>
+
+    <div class="pt-section-wrap pt-block-27"><!-- Exo 2 Font -->
+
+
+
+
+<section class="stats-section">
+  <div class="stats-grid">
+    <div class="stat-item" data-speed="1.05">
+      <div class="stat-icon">🛒</div>
+      <div class="stat-number" data-count="72">0</div>
+      <div class="stat-label">Projects Shipped</div>
+    </div>
+    <div class="stat-item" data-speed="1.02">
+      <div class="stat-icon">🌍️</div>
+      <div class="stat-number" data-count="5">0</div>
+      <div class="stat-label">Countries Served</div>
+    </div>
+    <div class="stat-item" data-speed="1.04">
+      <div class="stat-icon">🤖</div>
+      <div class="stat-number" data-count="27">0</div>
+      <div class="stat-label">AI Bots Live</div>
+    </div>
+    <div class="stat-item" data-speed="1.01">
+      <div class="stat-icon">🧠</div>
+      <div class="stat-number" data-count="99.97">0%</div>
+      <div class="stat-label">Client Brain Satisfaction</div>
+    </div>
+  </div>
+</section></div>
+
+    <div class="pt-ekit-heading" data-aos="fade-up">
+    <h2>Services We Offer -  <span class="pt-accent">“Your Vision, Our Stack”</span></h2>
+    <p class="pt-ekit-sub">One Team. Many Superpowers </p>
+  </div>
+
+    <div class="pt-section-wrap pt-block-31"><!-- Google Fonts + AOS + Style -->
+
+
+
+
+
+<section class="services-section">
+  <div class="services-grid">
+
+    <div class="service-card" data-aos="fade-up">
+      <div class="emoji">🤖</div>
+      <h3>AI Solutions</h3>
+      <p>Let’s add a brain to your biz.</p>
+    </div>
+
+    <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="emoji">🌐</div>
+      <h3>Web Development</h3>
+      <p>Pixel-perfect or nothing.</p>
+    </div>
+
+    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+      <div class="emoji">📱</div>
+      <h3>App Development</h3>
+      <p>Swipes that delight.</p>
+    </div>
+
+    <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+      <div class="emoji">🛡️</div>
+      <h3>Cybersecurity</h3>
+      <p>Hackers cry when we log in.</p>
+    </div>
+
+    <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+      <div class="emoji">🖥️</div>
+      <h3>Custom ERP Solution</h3>
+      <p>Your own CRM.</p>
+    </div>
+
+    <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+      <div class="emoji">🧠</div>
+      <h3>Biz Consultancy</h3>
+      <p>Take your Biz to new Heights.</p>
+    </div>
+
+  </div>
+</section></div>
+
+    <div class="pt-ekit-heading" data-aos="fade-up">
+    <h2>Why -  <span class="pt-accent">“PavitraTech?”</span></h2>
+    <p class="pt-ekit-sub">We’re not just another tech company. We’re the vibe.</p>
+  </div>
+
+    <div class="pt-section-wrap pt-block-35"><!-- How We Work - Futuristic Terminal Style Section with Hover-Triggered Typing, Animations & Glassmorphism -->
+
+
+
+<section class="work-section">
+  <div class="terminal-box">
+    <div class="terminal-line">Initiating : PavitraTech Work Protocol</div>
+    <div class="terminal-line">→ Step 1: Idea Jam Session ☕ — We brew ideas stronger than espresso shots.</div>
+    <div class="terminal-line">→ Step 2: Wireframe Wonders ✍️ — Scribble. Sketch. Structure. Sorted.</div>
+    <div class="terminal-line">→ Step 3: Dev Magic 🔧 — Code conjured with caffeine & clean logic.</div>
+    <div class="terminal-line">→ Step 4: QA Warzone ⚔️ — Bugs? Terminated with prejudice.</div>
+    <div class="terminal-line">→ Step 5: 🚀 Launch Like a Boss — No hiccups. Just high-fives.</div>
+  </div>
+</section></div>
+
+    <div class="pt-section-wrap pt-block-37"><!-- Google Fonts + AOS + Style -->
+
+
+
+
+
+<section class="services-section">
+  <div class="services-grid">
+
+    <div class="service-card" data-aos="fade-up">
+      <div class="emoji">⚡ </div>
+      <h3>Lightning Fast Turnarounds</h3>
+    </div>
+
+    <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="emoji">🔮 </div>
+      <h3>Designs from the Future</h3>
+    </div>
+
+    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+      <div class="emoji">🧩</div>
+      <h3> 100% Custom Build</h3>
+    </div>
+
+    <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+      <div class="emoji">🤝 ️</div>
+      <h3> Built with ❤️ + Code</h3>
+    </div>
+
+    <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+      <div class="emoji">🧭 ️</div>
+      <h3>Transparent & Talkative</h3>
+    </div>
+
+    <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+      <div class="emoji">🧠</div>
+      <h3>You’ll love our team</h3>
+    </div>
+
+  </div>
+</section></div>
+
+    <div class="pt-section-wrap pt-block-39"><div class="visionary-section">
+  <div class="particles"></div>
+
+  <div class="visionary-glass">
+    <div class="visionary-content">
+      <div class="terminal-tag">FOUNDER’S VISION</div>
+      <h2>🛰️ Meet the Visionary</h2>
+
+      <div class="visionary-quote">
+        I didn’t start PavitraTech to join the industry. I started it to change the game.
+        <div class="visionary-author">– Dhanvant Kumar, Founder  & CEO</div>
+      </div>
+
+      <div class="visionary-mission">
+        From day one, PavitraTech was never about fitting in—it was about standing out.  
+        Our mission isn’t just to build tech. It’s to build a <strong>legacy</strong>—crafted with purpose, driven by innovation, and powered by people who dare to think ahead.  
+        <br><br>
+        I invite you not to follow us—but to <strong>lead with us</strong> into the future.
+      </div>
+    </div>
+  </div>
+</div></div>
+
+    <section class="pt-hero-row pt-talk-row">
+        <div class="pt-hero-left"><div class="pt-ekit-heading" data-aos="fade-up">
+    <h2>Let's -  <span class="pt-accent">“Talk!”</span></h2>
+    
+  </div></div>
+        <div class="pt-hero-right pt-block-44"><div class="spline-wrapper">
+  <iframe src="https://my.spline.design/greetingrobot-LErDpTm2ynfz3k0aV0AvSaUd/" allowfullscreen></iframe>
+</div></div>
+      </section>
+
+    <div class="pt-section-wrap pt-block-46"><section style="background: #010101; padding: 100px 20px; font-family: 'Exo 2', sans-serif; overflow: hidden; position: relative;">
+  <div style="max-width: 900px; margin: 0 auto; position: relative;">
+    <div class="chat-container">
+
+      <!-- Client Message -->
+      <div class="chat-bubble client" data-text="☕ Client: Hi there!"></div>
+
+      <!-- PavitraTech Message -->
+      <div class="chat-bubble pavitra" data-text="🤖 PavitraAI: Namaste! How can we assist you today?"></div>
+
+      <!-- Client Message -->
+      <div class="chat-bubble client" data-text="📋 Client: I need  tech solution for my business!"></div>
+
+      <!-- PavitraTech Message -->
+      <div class="chat-bubble pavitra" data-text="🚀 PavitraAI: Brilliant! Let's create a stunning, futuristic experience for you!"></div>
+
+      <!-- Client Message -->
+      <div class="chat-bubble client" data-text="🧠 Client: Will it be AI-powered too?"></div>
+
+      <!-- PavitraTech Message -->
+      <div class="chat-bubble pavitra" data-text="✨ PavitraAI: Absolutely! You'll get your own custom AI Assistant too!"></div>
+
+      <!-- Client Message -->
+      <div class="chat-bubble client" data-text="🎯 Client: Awesome! Let's finalize the quote and Start!"></div>
+
+      <!-- PavitraTech Message -->
+      <div class="chat-bubble pavitra" data-text="🎉 PavitraAI: Great! Welcome to the PavitraTech Family!"></div>
+      
+
+    </div>
+
+  </div>
+</section></div>
+
+    <div class="pt-ekit-heading" data-aos="fade-up">
+    <h2>Real Reviews <span class="pt-accent">“No Robot Stuff”</span></h2>
+    <p class="pt-ekit-sub">Our clients say it better than we can...</p>
+  </div>
+
+    <div class="pt-testimonials-grid">
+    
+      <article class="pt-testimonial-card" data-aos="fade-up">
+        <p class="pt-quote">“We asked for sleek, we got stunning. PavitraTech didn’t just make us a website — they gave us a brand experience. Our clients now ask who built our site before asking what we do. That’s when you know it's fire.🔥💼💫”</p>
+        <div class="pt-reviewer">
+          <strong>Shalini Nathawat</strong>
+          <span>MD | SNtech</span>
+        </div>
+      </article>
+    
+      <article class="pt-testimonial-card" data-aos="fade-up">
+        <p class="pt-quote">“We went from zero to cyber-hero in weeks. PavitraTech didn’t just ship a site — they built an identity. From color palette to backend, everything just felt... next-gen. The Fiji market wasn’t ready. 😎🌐🚀”</p>
+        <div class="pt-reviewer">
+          <strong>Prashil Kumar</strong>
+          <span>CEO | Cyber Acads – Fiji</span>
+        </div>
+      </article>
+    
+      <article class="pt-testimonial-card" data-aos="fade-up">
+        <p class="pt-quote">“ERP systems are usually boring. Not this one. PavitraTech gave us automation, dashboards, and damn good design. My staff actually enjoys using the system — imagine that in a textile warehouse. 😂📊🧵”</p>
+        <div class="pt-reviewer">
+          <strong>D. Gupta</strong>
+          <span>Owner |  P Textiles </span>
+        </div>
+      </article>
+    
+  </div>
+
+    <div class="pt-section-wrap pt-block-52"><section class="industries-section">
+  <h2>🛰 Industries Transformed</h2>
+  <div class="tiles-wrapper">
+    <div class="industry-tile"><i>🛒</i><span>E-commerce</span></div>
+    <div class="industry-tile"><i>🎓</i><span>Education</span></div>
+    <div class="industry-tile"><i>⚖️</i><span>Legal</span></div>
+    <div class="industry-tile"><i>🩺</i><span>Healthcare</span></div>
+    <div class="industry-tile"><i>🚀</i><span>Startups</span></div>
+    <div class="industry-tile"><i>🏢</i><span>Real Estate</span></div>
+  </div>
+
+  <div class="cta-buttons">
+    <a href="connect-with-us.html">🧩 Solutions for Your Industry</a>
+    <a href="connect-with-us.html">🧠 Get a Personalized Consultation</a>
+  </div>
+</section></div>
+
+    <div class="pt-ekit-heading" data-aos="fade-up">
+    <h2>No shady stuff. <span class="pt-accent">“Just solid pricing ”</span></h2>
+    <p class="pt-ekit-sub">We believe in radical honesty — and pricing you don’t have to decode</p>
+  </div>
+
+    <div class="pt-section-wrap pt-block-56"><!-- Futuristic Pricing Section - Middle Card Bigger + Glass Hover + Features + Responsive -->
+
+
+
+<section class="clean-pricing">
+
+  <div class="pricing-tier-container">
+    <!-- Starter -->
+    <div class="tier-card">
+      <span class="emoji">🚀</span>
+      <h3>Starter</h3>
+      <p>For dreamers ready to build something bold.</p>
+      <ul>
+        <li>1 Landing Page Design</li>
+        <li>Basic SEO Setup</li>
+        <li>Fast Hosting Guidance</li>
+        <li>Email Support (5 Days)</li>
+        <li>Performance Optimization</li>
+        <li>Free Domain Suggestions</li>
+        <li>1 Revision Included</li>
+      </ul>
+      <a class="button" href="connect-with-us.html" target="_blank">Get Your Quote</a>
+    </div>
+
+    <!-- Growth (Highlighted Bigger Card) -->
+    <div class="tier-card">
+      <span class="emoji">🌟</span>
+      <h3>Growth</h3>
+      <p>For climbers scaling fast with serious intent.</p>
+      <ul>
+        <li>5–7 Pages Web/App</li>
+        <li>Advanced SEO & Analytics</li>
+        <li>Custom Integrations</li>
+        <li>Premium Hosting Setup</li>
+        <li>Live Chat Integration</li>
+        <li>Dedicated Support Team</li>
+        <li>3 Revisions Included</li>
+        <li>Speed Optimization</li>
+        <li>Free SSL & Security Suite</li>
+      </ul>
+      <a class="button" href="connect-with-us.html" target="_blank">Get Your Quote</a>
+    </div>
+
+    <!-- Custom -->
+    <div class="tier-card">
+      <span class="emoji">🧠</span>
+      <h3>Custom</h3>
+      <p>For legends building empires fully tailored.</p>
+      <ul>
+        <li>Unlimited Pages/Modules</li>
+        <li>AI Integration & Automation</li>
+        <li>Marketing Funnel Strategy</li>
+        <li>Cybersecurity Consulting</li>
+        <li>UI/UX Branding Suite</li>
+        <li>24/7 Priority Support</li>
+        <li>Dedicated Dev Team</li>
+        <li>Live chat Integration</li>
+         <li>5 revisions Included</li>
+        <li>Customized Solutions</li>
+        <li>Maintenance & SLA</li>
+      </ul>
+      <a class="button" href="connect-with-us.html" target="_blank">Get Your Quote</a>
+    </div>
+  </div>
+</section></div>
+
+    <div class="pt-section-wrap pt-block-58"><!-- Fonts -->
+
+
+
+
+<section class="build-section">
+  <div class="build-box">
+    <h3>Still scrolling? Let’s change that.</h3>
+    <p>Book a 15-min brain date with our founder.</p>
+    <div class="cta-flex">
+      <a href="connect-with-us.html" target="_blank">🧠 Book a Strategy Call</a>
+      <a href="https://wa.me/7091731922" target="_blank">💬 Let’s Talk on WhatsApp</a>
+    </div>
+  </div>
+</section></div>
+
+    <div class="pt-section-wrap pt-block-60"><!-- Botpress Chat Bubble Embed --></div>
+  </main>
+  <footer class="pt-footer">
+  <div class="pt-footer-grid">
+    <div class="pt-footer-col">
+      <div class="pt-brand pt-footer-brand"><span class="pt-brand-dot"></span><span>PAVITRATECH</span></div>
+      <p>Bold Tech for Brave Brands. Building next-gen websites, AI agents, cybersecurity, and scalable digital ecosystems.</p>
+    </div>
+    <div class="pt-footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="inside-pavitratech.html">Inside PavitraTech</a></li>
+        <li><a href="what-we-build.html">What We Build</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="development.html">Development</a></li>
+      </ul>
+    </div>
+    <div class="pt-footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="case-study.html">Case Studies</a></li>
+        <li><a href="join-pavitratech.html">Join PavitraTech</a></li>
+        <li><a href="connect-with-us.html">Connect With Us</a></li>
+        <li><a href="terms.html">Privacy Policy &amp; Terms</a></li>
+      </ul>
+    </div>
+    <div class="pt-footer-col">
+      <h4>Work Lounge</h4>
+      <p>C Block, Noida Sector 44,<br>Uttar Pradesh - 201301</p>
+      <p><a href="mailto:ceo@pavitratech.com">ceo@pavitratech.com</a><br><a href="mailto:grow@pavitratech.com">grow@pavitratech.com</a></p>
+      <p><a href="tel:+917667910342">+91 7667910342</a> • <a href="tel:+917091731922">+91 7091731922</a></p>
+    </div>
+  </div>
+  <div class="pt-footer-bottom">
+    <span>© 2026 PavitraTech. All rights reserved.</span>
+    <div class="pt-footer-socials">
+      <a href="https://in.linkedin.com/company/pavitra-tech" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://x.com/pavitra_tech" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.instagram.com/pavitratech/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+  </div>
+</footer>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.botpress.cloud/webchat/v3.0/inject.js"></script>
+  <script src="https://files.bpcontent.cloud/2025/05/19/09/20250519092449-MM55UM2V.js"></script>
+  <script src="scripts.js"></script>
+  <script>
+(function(){
+const openBtn = document.getElementById('openFormBtn');
+  const closeBtn = document.getElementById('closeFormBtn');
+  const popup = document.getElementById('contactFormPopup');
+
+  openBtn.addEventListener('click', () => {
+    popup.style.display = 'flex';
+  });
+
+  closeBtn.addEventListener('click', () => {
+    popup.style.display = 'none';
+  });
+})();
+</script>
+  <script>
+(function(){
+// Animate Numbers
+  const counters = document.querySelectorAll('.stat-number');
+
+  const animateCounter = (el) => {
+    const target = parseFloat(el.getAttribute('data-count'));
+    let count = 0;
+    const step = target / 60;
+
+    const update = () => {
+      count += step;
+      if (count >= target) {
+        el.textContent = target % 1 === 0 ? parseInt(target) : target + (el.textContent.includes('%') ? '%' : '');
+      } else {
+        el.textContent = target % 1 === 0 ? Math.floor(count) : count.toFixed(2) + (el.textContent.includes('%') ? '%' : '');
+        requestAnimationFrame(update);
+      }
+    };
+
+    update();
+  };
+
+  // Scroll & Entrance Observer
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        const counter = entry.target.querySelector('.stat-number');
+        if (counter) animateCounter(counter);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.6 });
+
+  document.querySelectorAll('.stat-item').forEach(item => observer.observe(item));
+
+  // Parallax Mouse Move
+  document.querySelectorAll('.stat-item').forEach(item => {
+    item.addEventListener('mousemove', (e) => {
+      const speed = item.getAttribute('data-speed') || 1;
+      const x = (window.innerWidth / 2 - e.pageX) / 80 * speed;
+      const y = (window.innerHeight / 2 - e.pageY) / 80 * speed;
+      item.style.transform = `translateY(-5px) rotateX(${y}deg) rotateY(${x}deg) scale(1.02)`;
+    });
+
+    item.addEventListener('mouseleave', () => {
+      item.style.transform = 'translateY(0) rotateX(0deg) rotateY(0deg) scale(1)';
+    });
+  });
+})();
+</script>
+  <script>
+(function(){
+AOS.init({
+    duration: 1000,
+    once: true,
+  });
+
+  // Parallax hover effect
+  document.querySelectorAll('.service-card').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const { offsetX, offsetY, target } = e;
+      const x = (offsetX - target.clientWidth / 2) / 20;
+      const y = (offsetY - target.clientHeight / 2) / 20;
+      card.style.transform = `rotateY(${x}deg) rotateX(${-y}deg) scale(1.05)`;
+    });
+
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = 'rotateY(0deg) rotateX(0deg) scale(1)';
+    });
+  });
+})();
+</script>
+  <script>
+(function(){
+AOS.init({
+    duration: 1000,
+    once: true,
+  });
+
+  // Parallax hover effect
+  document.querySelectorAll('.service-card').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const { offsetX, offsetY, target } = e;
+      const x = (offsetX - target.clientWidth / 2) / 20;
+      const y = (offsetY - target.clientHeight / 2) / 20;
+      card.style.transform = `rotateY(${x}deg) rotateX(${-y}deg) scale(1.05)`;
+    });
+
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = 'rotateY(0deg) rotateX(0deg) scale(1)';
+    });
+  });
+})();
+</script>
+  <script>
+(function(){
+// Scroll and typewriter control
+const bubbles = document.querySelectorAll('.chat-bubble');
+
+function typeText(element, text, speed = 30) {
+  let index = 0;
+  function type() {
+    if (index < text.length) {
+      element.innerHTML += text.charAt(index);
+      index++;
+      setTimeout(type, speed);
+    }
+  }
+  type();
+}
+
+window.addEventListener('scroll', () => {
+  const triggerBottom = window.innerHeight * 0.9;
+  bubbles.forEach(bubble => {
+    const bubbleTop = bubble.getBoundingClientRect().top;
+    if (bubbleTop < triggerBottom && !bubble.classList.contains('started')) {
+      bubble.classList.add('started');
+      bubble.style.opacity = 1;
+      bubble.style.transform = 'translateY(0)';
+      const text = bubble.getAttribute('data-text');
+      typeText(bubble, text);
+    }
+  });
+});
+
+// Parallax Motion (optional effect)
+document.addEventListener('mousemove', e => {
+  document.querySelectorAll('.chat-bubble').forEach(el => {
+    const speed = el.classList.contains('pavitra') ? 1.05 : 0.95;
+    el.style.transform += ` translate(${(e.clientX - window.innerWidth/2) * 0.0005 * speed}px, ${(e.clientY - window.innerHeight/2) * 0.0005 * speed}px)`;
+  });
+});
+})();
+</script>
+</body>
+</html>
