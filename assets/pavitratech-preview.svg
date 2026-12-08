@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05050A"/><stop offset="100%" stop-color="#130E24"/>
+    </linearGradient>
+    <linearGradient id="acc2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00FFE0"/><stop offset="100%" stop-color="#FF6464"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg2)"/>
+  <rect x="28" y="24" width="744" height="44" rx="10" fill="#12121F" stroke="#2E2A4A"/>
+  <circle cx="52" cy="46" r="6" fill="#FF6464"/><circle cx="72" cy="46" r="6" fill="#FBBF24"/><circle cx="92" cy="46" r="6" fill="#34D399"/>
+  <text x="400" y="51" text-anchor="middle" fill="#00FFE0" font-family="sans-serif" font-size="14" font-weight="bold">PAVITRATECH — FLAGSHIP DIGITAL ECOSYSTEM</text>
+  <rect x="44" y="96" width="712" height="145" rx="16" fill="#0D0D18" stroke="url(#acc2)" stroke-opacity="0.6"/>
+  <text x="76" y="148" fill="#F9F9F9" font-family="sans-serif" font-size="28" font-weight="bold">Bold Tech for Brave Brands</text>
+  <text x="76" y="182" fill="#A0FFCE" font-family="sans-serif" font-size="15">3D Spline Scenes • Glassmorphism • PavitraAI Automation</text>
+  <rect x="76" y="198" width="190" height="24" rx="12" fill="#00FFE0" fill-opacity="0.16"/>
+  <text x="171" y="214" text-anchor="middle" fill="#00FFE0" font-family="monospace" font-size="12">CLOUDFLARE READY</text>
+  <rect x="44" y="264" width="224" height="146" rx="14" fill="#0D0D18" stroke="#1E293B"/>
+  <text x="64" y="302" fill="#A0FFCE" font-family="sans-serif" font-size="16" font-weight="bold">Development</text>
+  <text x="64" y="330" fill="#94A3B8" font-family="sans-serif" font-size="13">Web, Apps &amp; SaaS</text>
+  <text x="64" y="378" fill="#00FFE0" font-family="monospace" font-size="12">React • Next • Flutter</text>
+  <rect x="288" y="264" width="224" height="146" rx="14" fill="#0D0D18" stroke="#1E293B"/>
+  <text x="308" y="302" fill="#A0FFCE" font-family="sans-serif" font-size="16" font-weight="bold">AI Solutions</text>
+  <text x="308" y="330" fill="#94A3B8" font-family="sans-serif" font-size="13">Chatbots &amp; Workflows</text>
+  <text x="308" y="378" fill="#7C62FF" font-family="monospace" font-size="12">OpenAI • Botpress</text>
+  <rect x="532" y="264" width="224" height="146" rx="14" fill="#0D0D18" stroke="#1E293B"/>
+  <text x="552" y="302" fill="#A0FFCE" font-family="sans-serif" font-size="16" font-weight="bold">Cybersecurity</text>
+  <text x="552" y="330" fill="#94A3B8" font-family="sans-serif" font-size="13">Audits &amp; Hardening</text>
+  <text x="552" y="378" fill="#FF6464" font-family="monospace" font-size="12">Zero-Trust • Compliance</text>
+</svg>

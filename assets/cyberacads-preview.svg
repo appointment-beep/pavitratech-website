@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07131E"/><stop offset="100%" stop-color="#0F2027"/>
+    </linearGradient>
+    <linearGradient id="acc1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00FFE0"/><stop offset="100%" stop-color="#7C62FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg1)"/>
+  <rect x="28" y="24" width="744" height="44" rx="10" fill="#0B1D2C" stroke="#1E3A5F"/>
+  <circle cx="52" cy="46" r="6" fill="#FF6464"/><circle cx="72" cy="46" r="6" fill="#FBBF24"/><circle cx="92" cy="46" r="6" fill="#34D399"/>
+  <text x="400" y="51" text-anchor="middle" fill="#A0FFCE" font-family="sans-serif" font-size="14" font-weight="bold">CYBERACADS — ED-TECH &amp; AI PORTAL</text>
+  <rect x="44" y="96" width="330" height="220" rx="14" fill="#091522" stroke="#00FFE0" stroke-opacity="0.4"/>
+  <text x="68" y="138" fill="#F9F9F9" font-family="sans-serif" font-size="24" font-weight="bold">CyberAcads</text>
+  <text x="68" y="168" fill="#94A3B8" font-family="sans-serif" font-size="14">Redesigned Dark UI + PavitraAI</text>
+  <rect x="68" y="192" width="150" height="36" rx="18" fill="url(#acc1)"/>
+  <text x="143" y="215" text-anchor="middle" fill="#010101" font-family="sans-serif" font-size="13" font-weight="bold">Explore Courses</text>
+  <rect x="68" y="248" width="275" height="44" rx="8" fill="#0F2438"/>
+  <text x="84" y="275" fill="#A0FFCE" font-family="monospace" font-size="13">+3.2x Student Onboarding Speed</text>
+  <rect x="400" y="96" width="356" height="102" rx="14" fill="#091522" stroke="#7C62FF" stroke-opacity="0.5"/>
+  <text x="424" y="134" fill="#A0FFCE" font-family="sans-serif" font-size="16" font-weight="bold">PavitraAI Support Bot</text>
+  <text x="424" y="164" fill="#CBD5E1" font-family="sans-serif" font-size="13">24/7 Course FAQs &amp; Automated Lead Routing</text>
+  <rect x="400" y="214" width="356" height="102" rx="14" fill="#091522" stroke="#00FFE0" stroke-opacity="0.35"/>
+  <text x="424" y="252" fill="#38BDF8" font-family="sans-serif" font-size="16" font-weight="bold">CRM + Analytics Pipeline</text>
+  <text x="424" y="282" fill="#CBD5E1" font-family="sans-serif" font-size="13">Google Sheets Sync &amp; Core Web Vitals 95+</text>
+  <rect x="44" y="340" width="712" height="76" rx="12" fill="#07111C" stroke="#1E293B"/>
+  <text x="72" y="384" fill="#F9F9F9" font-family="monospace" font-size="14">STACK: Dark UI/UX • PavitraAI • Google Workspace CRM • Technical SEO</text>
+</svg>
